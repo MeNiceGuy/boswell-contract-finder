@@ -1,18 +1,23 @@
 {
- "generated_at": "2026-12-22T12:39:38.606486+00:00",
+ "generated_at": "2026-12-23T12:39:38.076407+00:00",
  "company": "Boswell Consulting Agency LLC",
  "counts": {
-  "SAM": 81,
-  "VA": 533,
-  "SC": 149,
-  "NC": 210,
+  "SAM": 83,
+  "VA": 527,
+  "SC": 0,
+  "NC": 211,
   "NV": 4,
-  "SUBNET": 4,
+  "SUBNET": 5,
   "LOCAL": 2,
   "BIDNET": 0
  },
  "sam_mode": "api",
- "failures": [],
+ "failures": [
+  {
+   "source": "SC",
+   "message": "('Connection broken: IncompleteRead(32768 bytes read, 73201 more expected)', IncompleteRead(32768 bytes read, 73201 more expected))"
+  }
+ ],
  "leg_status": {
   "BIDNET": "disabled: BidNet Direct has no public bid search (login-gated, checked 2026-11-03); member coverage runs through the noon scan's signed-in browser check",
   "LOCAL": "local boards checked: Petersburg, Hopewell and Colonial Heights city bid boards (CivicPlus, public). Covered through the VA leg's eVA pull: Petersburg City Public Schools and Prince George County (they post only on eVA). Not scrapable, not pulled: Chesterfield County (Bonfire JS app; Proactis PInG until 2027), City of Richmond (OpenGov JS app), Dinwiddie County (BidNet Direct, login-gated like the BidNet leg)."
@@ -49,81 +54,6 @@
   }
  ],
  "worklist": [
-  {
-   "id": "VA-IV131942",
-   "title": "RFQ 717035: Carpet Cleaning, Hard Floor Maintenance, and Restoration Cleaning Services",
-   "src": "VA",
-   "sol_type": "rfq_quote",
-   "prime": "",
-   "agency": "County of Loudoun",
-   "due": "2026-12-29T16:00:00Z",
-   "score": 27,
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "reasons": [
-    "Orals not confirmed",
-    "Eligibility not confirmed"
-   ]
-  },
-  {
-   "id": "VA-IV132957",
-   "title": "Hotel Lodging in Wytheville, VA for 20 people July 2027",
-   "src": "VA",
-   "sol_type": "rfq_quote",
-   "prime": "",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "due": "2026-12-29T17:00:00Z",
-   "score": 27,
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "reasons": [
-    "Orals not confirmed",
-    "Eligibility not confirmed"
-   ]
-  },
-  {
-   "id": "VA-IV133092",
-   "title": "Hotel Lodging in Lynchburg, VA for 15 people June 2027",
-   "src": "VA",
-   "sol_type": "rfq_quote",
-   "prime": "",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "due": "2026-12-29T17:00:00Z",
-   "score": 27,
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "reasons": [
-    "Orals not confirmed",
-    "Eligibility not confirmed"
-   ]
-  },
-  {
-   "id": "VA-IV133218",
-   "title": "Lynchburg, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in June 2027",
-   "src": "VA",
-   "sol_type": "rfq_quote",
-   "prime": "",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "due": "2026-12-29T17:00:00Z",
-   "score": 27,
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "reasons": [
-    "Orals not confirmed",
-    "Eligibility not confirmed"
-   ]
-  },
-  {
-   "id": "VA-IV132997",
-   "title": "Wytheville, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in July 2027",
-   "src": "VA",
-   "sol_type": "rfq_quote",
-   "prime": "",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "due": "2026-12-29T17:00:00Z",
-   "score": 27,
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "reasons": [
-    "Orals not confirmed",
-    "Eligibility not confirmed"
-   ]
-  },
   {
    "id": "VA-IV132044",
    "title": "A/E Services for Quarles Elementary & Early Learning Center",
@@ -275,6 +205,21 @@
    ]
   },
   {
+   "id": "VA-IV133627",
+   "title": "Norfolk or Virginia Beach Hotel Lodging/Conference Facility/Meals - November 2027",
+   "src": "VA",
+   "sol_type": "rfq_quote",
+   "prime": "",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "due": "2027-01-14T17:00:00Z",
+   "score": 19,
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "reasons": [
+    "Orals not confirmed",
+    "Eligibility not confirmed"
+   ]
+  },
+  {
    "id": "SAM-38a4b06439a64360a68682129782111b",
    "title": "Prescription Drug Ecosystem Model Monitoring Contract",
    "src": "SAM",
@@ -350,6 +295,21 @@
    ]
   },
   {
+   "id": "SUBNET-inland-empire-utilities-agency-chino-basin-program-aquifer-replenishing-facilities-design-project",
+   "title": "Inland Empire Utilities Agency - Chino Basin Program Aquifer Replenishing Facilities Design Project, Project Number EN25022.02 JV-26-013",
+   "src": "SUBNET",
+   "sol_type": "subcontract",
+   "prime": "Ardurra Group, Inc.",
+   "agency": "Ardurra Group, Inc.",
+   "due": "2027-01-21T00:00:00-05:00",
+   "score": 34,
+   "url": "https://legacy.sba.gov/opportunity/inland-empire-utilities-agency-chino-basin-program-aquifer-replenishing-facilities-design-project",
+   "reasons": [
+    "Orals not confirmed",
+    "Eligibility not confirmed"
+   ]
+  },
+  {
    "id": "VA-IV132440",
    "title": "RFQ 702022: Construction of Evergreen Mills Road, Watson Road, and Reservoir Road Improvements",
    "src": "VA",
@@ -395,30 +355,75 @@
    ]
   },
   {
-   "id": "SC-27-005-Beaufort County School Distric",
-   "title": "Grant Evaluation Services",
-   "src": "SC",
+   "id": "VA-IV133109",
+   "title": "Lifeguards 2027",
+   "src": "VA",
    "sol_type": "rfq_quote",
    "prime": "",
-   "agency": "Beaufort County School District",
-   "due": "2027-02-03T16:00:00-05:00",
-   "score": 19,
-   "url": "https://www.bidnetdirect.com/south-carolina/beaufortcountyschooldistrict",
+   "agency": "Augusta County Government",
+   "due": "2027-02-25T14:00:00Z",
+   "score": 27,
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "reasons": [
     "Orals not confirmed",
     "Eligibility not confirmed"
    ]
   },
   {
-   "id": "SC-n/a-Chester Metropolitan District",
-   "title": "RFQ: Safety Program Support Services & Training",
-   "src": "SC",
+   "id": "VA-IV116974",
+   "title": "A/E Services for Category B Services / RFQ#CB-26",
+   "src": "VA",
    "sol_type": "rfq_quote",
    "prime": "",
-   "agency": "Chester Metropolitan District",
-   "due": "2027-02-18T14:00:00-05:00",
+   "agency": "Radford University",
+   "due": "2027-03-29T00:00:00Z",
    "score": 31,
-   "url": "https://chestermetrosc.com/2026/12/safetyrfq/",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "reasons": [
+    "Orals not confirmed",
+    "Eligibility not confirmed"
+   ]
+  },
+  {
+   "id": "VA-IV129626",
+   "title": "Service To Provide Pumping, Removing of Grease from Nottoway Correctional Center & Work Center",
+   "src": "VA",
+   "sol_type": "rfq_quote",
+   "prime": "",
+   "agency": "Nottoway Correctional Center",
+   "due": "2027-09-30T00:00:00Z",
+   "score": 27,
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "reasons": [
+    "Orals not confirmed",
+    "Eligibility not confirmed"
+   ]
+  },
+  {
+   "id": "VA-IV131603",
+   "title": "VCCS 2026-2027 Small Purchase Procurement for AE Services (CAT B)",
+   "src": "VA",
+   "sol_type": "rfq_quote",
+   "prime": "",
+   "agency": "Virginia Community College System - System Office",
+   "due": "2027-12-30T17:00:00Z",
+   "score": 31,
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "reasons": [
+    "Orals not confirmed",
+    "Eligibility not confirmed"
+   ]
+  },
+  {
+   "id": "VA-IV60491",
+   "title": "RFQ 648812:  Concession Food Services (Supplemental)",
+   "src": "VA",
+   "sol_type": "rfq_quote",
+   "prime": "",
+   "agency": "County of Loudoun",
+   "due": "2028-01-31T00:00:00Z",
+   "score": 7,
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "reasons": [
     "Orals not confirmed",
     "Eligibility not confirmed"
@@ -549,6 +554,47 @@
    "relevant": true,
    "screened": "full notice",
    "sol_type": "rfq_quote"
+  },
+  {
+   "id": "SAM-0b2ac069b468423cad45a50f6bdf4126",
+   "src": "SAM",
+   "title": "Independent IT Contract Portfolio Review Support",
+   "sol": "W9128Z27QA001",
+   "type": "o",
+   "dept": "DEPT OF DEFENSE",
+   "agency": "DEPT OF THE ARMY",
+   "office": "W6QK ACC-APG DIR",
+   "posted": "2026-12-22",
+   "due": "2027-01-19T13:00:00-05:00",
+   "snippet": "",
+   "desc": "This acquisition is being conducted as a 100% Service-Disabled Veteran-Owned Small Business\n\n(SDVOSB) set-aside under North American Industry Classification System (NAICS) code 541611\n\n(Administrative Management and General Management Consulting Services), with an applicable smallbusiness\n\nsize standard of $34,000,000.00.\n\n Quotations must conform strictly to all terms, conditions, specifications, clauses, provisions, and delivery\n\nschedules set forth in this solicitation. Offerors are advised that non-compliant submissions--including\n\nmissing signatures, uncompleted representations, or conditional pricing--may result in the offer being\n\ndetermined non-responsive and ineligible for award.\n\n Submission Method: Quotations must be submitted via email directly to the Government points of contact\n\nspecified below. Submissions through SAM.gov will not be accepted.\n\n Contracting Officer: Shelby Saum (shelby.a.saum.civ@army.mil) Contract Specialist: Kristen Zigmont (kristen.zigmont.civ@army.mil)\n\nClosing Date and Time: Quotations must be received by both points of contact no later than 19 January\n\n2027 at 01:00 PM Eastern Standard Time (EST). Late quotations will not be accepted or considered for\n\naward.\n\nSolicitation Questions: Questions concerning this solicitation must be submitted in writing via email to the\n\nContract Specialist, kristen.zigmont.civ@army.mil with a copy to the Contracting Officer, shelby.a.saum.civ@army.mil no later than 10:00 AM Eastern Standard Time (EST) on 12",
+   "naics": [
+    "541611"
+   ],
+   "set_aside": "SBA",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/0b2ac069b468423cad45a50f6bdf4126/view",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed"
+    ],
+    "eligibility": "confirmed"
+   },
+   "out": false,
+   "score": 73,
+   "why": [
+    "Core NAICS 541611",
+    "Keywords: management consulting, consulting",
+    "Total small business set-aside you qualify for"
+   ],
+   "relevant": true,
+   "screened": "full notice",
+   "sol_type": "other"
   },
   {
    "id": "SAM-a26d1e7d031e4e7da7fdd02419afc2bb",
@@ -1123,7 +1169,7 @@
    "sol_type": "other"
   },
   {
-   "id": "SAM-c65818ecbb174d9f84dab136ad2da89a",
+   "id": "SAM-30a13138444a44679ffe358fd668320a",
    "src": "SAM",
    "title": "INDO-PACIFIC MARITIME AND SURFACE TRANSPORTATION PROJECT SCOPING MISSIONS (PSM)",
    "sol": "1131PL27R0007",
@@ -1131,16 +1177,16 @@
    "dept": "UNITED STATES TRADE AND DEVELOPMENT AGENCY",
    "agency": "UNITED STATES TRADE AND DEVELOPMENT AGENCY",
    "office": "US TRADE AND DEVELOPMENT AGENCY",
-   "posted": "2026-12-09",
-   "due": "2027-01-08T13:00:00-05:00",
+   "posted": "2026-12-22",
+   "due": "2027-01-15T12:00:00-05:00",
    "snippet": "",
-   "desc": "AMENDMENT 0001 - Correction to change solicitation to \"Unrestricted\" under naics code 541690 . No set-aside used. Correct Date/Year on the Past Performance Survey. All Else Remain Unchanged \n\n SOLICITATION NUMBER: 1131PL27R0007 \n\n ISSUANCE DATE: December 7, 2026 \n\nCLOSING DATE: January 8, 2027, at 1:00 PM, Arlington, VA Time \n\n This Request for Proposal was prepared in accordance with the format in Federal Acquisition Regulation (FAR) Subpart 12.6 and procedures in Subpart 15.3 as supplemented with additional information included in this notice. This announcement constitutes the only RFP; offers are being requested and a written solicitation will not be issued. \n\n This solicitation is being issued IAW FAR Part 15. The Government will offer one award resulting from this solicitation to the offeror who is deemed responsible and is determined, based on the evaluation factors and sub factors, to represent the best value to the Government.\n\n This procurement is UNRESTRICTED under NAICS Code 541690, Other Scientific and Technical Consulting Services. Award is limited to U.S. Firms or U.S. individuals. Contractor and U.S. subcontractor employees used shall be either U.S. citizens or non-U.S. citizens lawfully admitted for permanent residence in the United States. \n\n Contractor use of subcontractors is limited to less than fifty percent of the proposed price. \n\n THE FOLLOWING ITEMS REPRESENT THE \"PROPOSAL PACKAGE\" THAT SHOULD BE RETURNED IN RESPONSE TO THIS SOLICITATION (Addendum to ",
+   "desc": "AMENDMENT 00002 - QUESTIONS AND REPONSES TO SOLICITATION NUMBER: 1131PL27R0007 - THIS SOLICITATION CLOSING DATE HAS BEEN EXTENDED TO CLOSE ON FRIDAY 15TH JANUARY 2027, AT 12N00N ARLINGTON, VIRGINIA TIME. \n\n AMENDMENT 0001 - Correction to change solicitation to \"Unrestricted\" under naics code 541690 . No set-aside used. Correct Date/Year on the Past Performance Survey. All Else Remain Unchanged \n\n SOLICITATION NUMBER: 1131PL27R0007 \n\n ISSUANCE DATE: December 7, 2026 \n\nCLOSING DATE: EXTENDED to January 15, 2027, at 12:00 Noon, Arlington, VA Time \n\n This Request for Proposal was prepared in accordance with the format in Federal Acquisition Regulation (FAR) Subpart 12.6 and procedures in Subpart 15.3 as supplemented with additional information included in this notice. This announcement constitutes the only RFP; offers are being requested and a written solicitation will not be issued. \n\n This solicitation is being issued IAW FAR Part 15. The Government will offer one award resulting from this solicitation to the offeror who is deemed responsible and is determined, based on the evaluation factors and sub factors, to represent the best value to the Government.\n\n This procurement is UNRESTRICTED under NAICS Code 541690, Other Scientific and Technical Consulting Services. Award is limited to U.S. Firms or U.S. individuals. Contractor and U.S. subcontractor employees used shall be either U.S. citizens or non-U.S. citizens lawfully admitted for permanent residence in the United States. ",
    "naics": [
     "541690"
    ],
    "set_aside": "NONE",
    "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/c65818ecbb174d9f84dab136ad2da89a/view",
+   "url": "https://sam.gov/workspace/contract/opp/30a13138444a44679ffe358fd668320a/view",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -1161,44 +1207,6 @@
    ],
    "relevant": true,
    "screened": "full notice",
-   "sol_type": "rfp"
-  },
-  {
-   "id": "SC-12025-Clemson University",
-   "src": "SC",
-   "title": "Defense Relations Consulting \u2014 RFP 12025",
-   "sol": "12025",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Clemson University",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-14T14:00:00-05:00",
-   "snippet": "Clemson University is seeking proposals from qualified firms to provide defense relations and strategic consulting services. Services include supporting Clemson\u2019s defense-related research, innovation, workforce development, and national security priorities; id",
-   "desc": "Clemson University is seeking proposals from qualified firms to provide defense relations and strategic consulting services. Services include supporting Clemson\u2019s defense-related research, innovation, workforce development, and national security priorities; identifying federal funding opportunities; and strengthening relationships with defense agencies and other stakeholders.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://clemson.ionwave.net/HomePage.aspx",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 46,
-   "why": [
-    "Keywords: research, innovation, strategic, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
    "sol_type": "rfp"
   },
   {
@@ -1317,47 +1325,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SAM-f99c57cb4e714389ae11d5d4d85bded3",
-   "src": "SAM",
-   "title": "R408--FY27 Mock Life Safety-Joint Commission Survey",
-   "sol": "36C24827Q0054",
-   "type": "o",
-   "dept": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
-   "office": "248-NETWORK CONTRACT OFFICE 8 (36C248)",
-   "posted": "2026-12-21",
-   "due": "2026-12-29T13:00:00-05:00",
-   "snippet": "",
-   "desc": "The purpose of this amendment is to extend the response due date from DEC 22, 2026, to DEC 29, 2026.\nAnother amendment will be published to post responses to the questions submitted.\nThere are no additional change to the terms and conditions of the solicitation.",
-   "naics": [
-    "541690"
-   ],
-   "set_aside": "",
-   "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/f99c57cb4e714389ae11d5d4d85bded3/view",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 44,
-   "why": [
-    "Secondary NAICS 541690",
-    "Keywords: survey"
-   ],
-   "relevant": true,
-   "screened": "full notice",
-   "sol_type": "other"
-  },
-  {
    "id": "VA-IV131052",
    "src": "VA",
    "title": "Consulting Services for the Department of Social Services",
@@ -1395,85 +1362,6 @@
    ],
    "relevant": true,
    "sol_type": "rfq_quote"
-  },
-  {
-   "id": "SC-SRC0000246-Medical University of South Ca",
-   "src": "SC",
-   "title": "Strategic Consulting Services",
-   "sol": "SRC0000246",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Medical University of South Carolina",
-   "office": "",
-   "posted": "2026-12-17T00:00:00-05:00",
-   "due": "2027-02-01T11:00:00-05:00",
-   "snippet": "Strategic Consulting Services",
-   "desc": "Strategic Consulting Services",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       273",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 41,
-   "why": [
-    "Keywords: strategic, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SAM-f15de6ca02ea413a8c646c72c51cc1aa",
-   "src": "SAM",
-   "title": "Economic Model Validation Support Services.",
-   "sol": "86615527Q00007",
-   "type": "r",
-   "dept": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
-   "agency": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
-   "office": "CPO : GNMA SUPPORT DIVISION",
-   "posted": "2026-12-21",
-   "due": "2026-12-29T14:00:00-05:00",
-   "snippet": "",
-   "desc": "The Department of Housing and Urban Development (HUD), Ginnie Mae, Office of Enterprise Risk (OER), has a requirement for Economic Model Valuation Support Services. HUD is seeking a contractor to conduct a thorough analysis of model validation to achieve the Government National Mortgage Association\u2019s (Ginnie Mae\u2019s) objective of increasing global competitiveness and generate incremental demand from new sources for Ginnie Mae Mortgage-Backed Securities (MBS)",
-   "naics": [
-    "541690"
-   ],
-   "set_aside": "NONE",
-   "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/f15de6ca02ea413a8c646c72c51cc1aa/view",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 38,
-   "why": [
-    "Secondary NAICS 541690",
-    "Keywords: analysis"
-   ],
-   "relevant": true,
-   "screened": "full notice",
-   "sol_type": "other"
   },
   {
    "id": "VA-IV132625",
@@ -1710,158 +1598,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SC-RFP 2523-Calhoun County",
-   "src": "SC",
-   "title": "CALHOUN COUNTY COMPREHENSIVE AND COMPENSATION SALARY STUDY",
-   "sol": "RFP 2523",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Calhoun County",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-02-16T14:00:00-05:00",
-   "snippet": "Develop a Comprehensive Classification & Compensation System: Conduct a review and analysis of the job descriptions for the various positions throughout The County of Calhoun and use that data to update job classification system as well as a compensation study",
-   "desc": "Develop a Comprehensive Classification & Compensation System: Conduct a review and analysis of the job descriptions for the various positions throughout The County of Calhoun and use that data to update job classification system as well as a compensation study, taking into account changes in Federal and State laws, especially exempt / non-exempt status. The Respondent shall provide a financial impact analysis and make recommendations for implementation phases.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.bidnetdirect.com/south-carolina/calhouncounty",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 38,
-   "why": [
-    "Keywords: study, analysis",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "SC-12028-Clemson University",
-   "src": "SC",
-   "title": "12028 (Federal Relations Strategy Assistance \u2014 RFP 12028)",
-   "sol": "12028",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Clemson University",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-21T14:00:00-05:00",
-   "snippet": "Clemson University is seeking proposals from a full-service, bipartisan governmental relations firm to provide federal relations strategy and consulting services. Services include supporting Clemson\u2019s federal priorities, identifying funding opportunities, moni",
-   "desc": "Clemson University is seeking proposals from a full-service, bipartisan governmental relations firm to provide federal relations strategy and consulting services. Services include supporting Clemson\u2019s federal priorities, identifying funding opportunities, monitoring legislative and regulatory developments, and strengthening relationships with federal agencies and other stakeholders.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://clemson.ionwave.net/HomePage.aspx",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 38,
-   "why": [
-    "Keywords: strategy, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "SC-SRC0000207-Department of Public Health",
-   "src": "SC",
-   "title": "IT Consulting: Laboratory Information Management System (LIMS)",
-   "sol": "SRC0000207",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Public Health",
-   "office": "",
-   "posted": "2026-12-03T00:00:00-05:00",
-   "due": "2027-01-07T14:30:00-05:00",
-   "snippet": "It is the intent of the State of South Carolina, South Carolina Department of Public Health (DPH) to solicit proposals from qualified and experienced contractors to conduct a comprehensive assessment of the Laboratory Information Management System (LIMS), Open",
-   "desc": "It is the intent of the State of South Carolina, South Carolina Department of Public Health (DPH) to solicit proposals from qualified and experienced contractors to conduct a comprehensive assessment of the Laboratory Information Management System (LIMS), OpenELIS (OE).",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       217",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 38,
-   "why": [
-    "Keywords: assessment, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-5400030281-Department of Education",
-   "src": "SC",
-   "title": "Student Transportation Assessment and Review",
-   "sol": "5400030281",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Education",
-   "office": "",
-   "posted": "2026-10-14T00:00:00-05:00",
-   "due": "2027-01-07T11:00:00-05:00",
-   "snippet": "The purpose of this Request for Proposals (RFP) is to obtain expert consulting services to evaluate the effectiveness, efficiency, compliance, and sustainability of current student transportation programs and to identify opportunities for operational improveme",
-   "desc": "The purpose of this Request for Proposals (RFP) is to obtain expert consulting services to evaluate the effectiveness, efficiency, compliance, and sustainability of current student transportation programs and to identify opportunities for operational improvements, cost savings, enhanced service delivery, and alignment with the practices of the state and South Carolina Department of Education.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://apps.sceis.sc.gov/SCSolicitationWeb/solicitationAttachment.do?solicitnumber=5400030281",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 38,
-   "why": [
-    "Keywords: assessment, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
    "id": "VA-IV132424",
    "src": "VA",
    "title": "RFP 27-102-2647 Actuarial Services for Other Post-Employment Benefits",
@@ -1938,82 +1674,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "SC-n/a-Town of Lyman",
-   "src": "SC",
-   "title": "Downtown Lyman Master Plan",
-   "sol": "n/a",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Town of Lyman",
-   "office": "",
-   "posted": "2026-12-17T00:00:00-05:00",
-   "due": "2027-01-21T14:00:00-05:00",
-   "snippet": "The Town of Lyman seeks qualifications from experienced professional planning, urban design, landscape architecture, economic development, transportation, engineering, or multidisciplinary firms to develop a Downtown Master Plan. The plan will establish a comm",
-   "desc": "The Town of Lyman seeks qualifications from experienced professional planning, urban design, landscape architecture, economic development, transportation, engineering, or multidisciplinary firms to develop a Downtown Master Plan. The plan will establish a community-supported vision and actionable implementation strategy addressing economic development, redevelopment, streetscape improvements, connectivity, infrastructure, land use, public engagement, and investment opportunities.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.lymansc.gov/departments/administration/bids_and_proposals/index.php",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 35,
-   "why": [
-    "Keywords: strategy, economic development",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-SRC0000096-Department of Transportation",
-   "src": "SC",
-   "title": "SCDOT P3 POLICY AND PROCEDURES DEVELOPMENT",
-   "sol": "SRC0000096",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Transportation",
-   "office": "",
-   "posted": "2026-11-17T00:00:00-05:00",
-   "due": "2027-01-13T11:00:00-05:00",
-   "snippet": "The South Carolina Department of Transportation (SCDOT) is seeking professional consulting services to assist the Department in developing a comprehensive framework of policies, procedures, guidance, and supporting tools for the evaluation, development, procur",
-   "desc": "The South Carolina Department of Transportation (SCDOT) is seeking professional consulting services to assist the Department in developing a comprehensive framework of policies, procedures, guidance, and supporting tools for the evaluation, development, procurement, negotiation, execution, and administration of Public-Private Partnerships (P3s) and other applicable alternative delivery and innovative finance transactions.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       115",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 35,
-   "why": [
-    "Keywords: evaluation, consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "SAM-6a4c1667c7294c739746ed1912972606",
@@ -2172,45 +1832,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV133194",
-   "src": "VA",
-   "title": "408347 - Laboratory Analysis Services",
-   "sol": "Invitation for Bids 133194",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Hampton Roads Sanitation District",
-   "office": "HRSD",
-   "posted": "2026-12-16T09:41:46.657Z",
-   "due": "2026-12-29T14:30:00Z",
-   "snippet": "This Solicitation is for advertisement purposes ONLY \u00e2\u0080\u0093 Do Not Respond in eVA. TO SUBMIT A BID, you must be a Registered Supplier with HRSD. Suppliers must be fully registered in our ERP system prior to submitting a response. Please allow sufficient time for ",
-   "desc": "This Solicitation is for advertisement purposes ONLY \u00e2\u0080\u0093 Do Not Respond in eVA. TO SUBMIT A BID, you must be a Registered Supplier with HRSD. Suppliers must be fully registered in our ERP system prior to submitting a response. Please allow sufficient time for registration and approval, as incomplete or late registrations may prevent participation. To register (new), see attached: How to Register with HRSD. To log in (existing) OR for Technical Assistance, contact the HRSD Help Desk at erphelp@hrsd.com. Please DO NOT contact the Buyer listed for additional Solicitation documents. You will be redirected to the HRSD Help Desk.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: analysis",
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "VA-IV133060",
@@ -2525,348 +2146,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SC-2136-SBF-City of Rock Hill",
-   "src": "SC",
-   "title": "SBF: Rock Hill - Fort Mill Transportation Study (RFATS) MPO Project Management Services",
-   "sol": "2136-SBF",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "City of Rock Hill",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-14T17:00:00-05:00",
-   "snippet": "The City of Rock Hill, South Carolina, the lead staff agency for the Rock Hill - Fort Mill Transportation Study (RFATS) is seeking a qualified consultant to assist staff in the provision of MPO Project Management Services for the RFATS Study Area on an on-call",
-   "desc": "The City of Rock Hill, South Carolina, the lead staff agency for the Rock Hill - Fort Mill Transportation Study (RFATS) is seeking a qualified consultant to assist staff in the provision of MPO Project Management Services for the RFATS Study Area on an on-call, project specific basis.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://procurement.opengov.com/portal/cityofrockhill/projects/335469",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: study",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-SRC0000253-Department of Probation, Parol",
-   "src": "SC",
-   "title": "Inmate Psychological Evaluations",
-   "sol": "SRC0000253",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Probation, Parole and Pardon",
-   "office": "",
-   "posted": "2026-12-15T00:00:00-05:00",
-   "due": "2027-01-06T15:00:00-05:00",
-   "snippet": "This is a Fixed Price Bid that was originally issued under SRM Solicitation Number 5400029010. If you were awarded a contract under that solicitation, you do not need to resubmit it.",
-   "desc": "This is a Fixed Price Bid that was originally issued under SRM Solicitation Number 5400029010. If you were awarded a contract under that solicitation, you do not need to resubmit it.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       264",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: evaluation",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-SRC0000216-Department of Education",
-   "src": "SC",
-   "title": "Student Transportation Assessment and Review",
-   "sol": "SRC0000216",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Education",
-   "office": "",
-   "posted": "2026-12-09T00:00:00-05:00",
-   "due": "2027-01-18T11:00:00-05:00",
-   "snippet": "This publishing replaces solicitation 5400030281. All offers must be submitted in SCPro.",
-   "desc": "This publishing replaces solicitation 5400030281. All offers must be submitted in SCPro.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       239",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: assessment",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-2027-RFPQ-13-Lexington County",
-   "src": "SC",
-   "title": "On-Call Information Technology & Security Projects Consulting Services",
-   "sol": "2027-RFPQ-13",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Lexington County",
-   "office": "",
-   "posted": "2026-12-09T00:00:00-05:00",
-   "due": "2027-01-06T14:00:00-05:00",
-   "snippet": "On-Call Information Technology & Security Projects Consulting Services\r\n\n*Solicitation available on December 9, 2026 at 9am EST*",
-   "desc": "On-Call Information Technology & Security Projects Consulting Services\r\n\n*Solicitation available on December 9, 2026 at 9am EST*",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://lexingtoncounty.ionwave.net/Login.aspx",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-202714-Pickens County",
-   "src": "SC",
-   "title": "2027 COMPREHENSIVE PLAN UPDATE",
-   "sol": "202714",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Pickens County",
-   "office": "",
-   "posted": "2026-12-03T00:00:00-05:00",
-   "due": "2027-01-19T15:30:00-05:00",
-   "snippet": "Pickens County is accepting sealed proposals for the 2027 comprehensive plan update for the Planning Department. Any firms interested in submitting a proposal may contact Pickens County at 864-898-5854 or go to our website at www.pickenscountysc.gov and downlo",
-   "desc": "Pickens County is accepting sealed proposals for the 2027 comprehensive plan update for the Planning Department. Any firms interested in submitting a proposal may contact Pickens County at 864-898-5854 or go to our website at www.pickenscountysc.gov and download the proposal. Proposals will be accepted until 3:30 pm January 19th 2027.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://pickenscountysc.tylerportico.com/va/vendor-access/registration",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: plan update",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-RFP 2027-008-Richland School District One",
-   "src": "SC",
-   "title": "Provide Classification and Compensation Study",
-   "sol": "RFP 2027-008",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Richland School District One",
-   "office": "",
-   "posted": "2026-12-02T00:00:00-05:00",
-   "due": "2027-01-05T14:00:00-05:00",
-   "snippet": "Richland One is seeking a qualified vendor to facilitate a review of and updates to its existing positions, job descriptions, position classifications, and salary schedules. The purpose of this project is to evaluate the accuracy, consistency, alignment, and m",
-   "desc": "Richland One is seeking a qualified vendor to facilitate a review of and updates to its existing positions, job descriptions, position classifications, and salary schedules. The purpose of this project is to evaluate the accuracy, consistency, alignment, and market competitiveness of the District\u2019s positions and compensation structure in relation to comparable school districts, and to propose adjustments to leverage the District\u2019s ability to recruit and retain highly qualified staff.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.richlandone.org/departments/procurement-services/solicitations",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: study",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "SC-SRC0000156-Department of Education",
-   "src": "SC",
-   "title": "External Review & Improvement Consulting Services",
-   "sol": "SRC0000156",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Education",
-   "office": "",
-   "posted": "2026-11-23T00:00:00-05:00",
-   "due": "2027-01-15T16:00:00-05:00",
-   "snippet": "External Review & Improvement Consulting Services",
-   "desc": "External Review & Improvement Consulting Services",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       169",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-3064-York County",
-   "src": "SC",
-   "title": "Consulting Services for the Development of a Parks Master Plan",
-   "sol": "3064",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "York County",
-   "office": "",
-   "posted": "2026-11-10T00:00:00-05:00",
-   "due": "2027-01-07T11:00:00-05:00",
-   "snippet": "York County is interested in receiving sealed bids for consulting services for the Development of a Parks Master Plan.",
-   "desc": "York County is interested in receiving sealed bids for consulting services for the Development of a Parks Master Plan.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.yorkcountygov.com/437/Active-Bids",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-n/a-City of Folly Beach",
-   "src": "SC",
-   "title": "REQUEST FOR PROPOSALS (RFP 03-26) CITY OF FOLLY BEACH SHORT-TERM RENTAL ORDINANCE STUDY",
-   "sol": "n/a",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "City of Folly Beach",
-   "office": "",
-   "posted": "2026-08-19T00:00:00-05:00",
-   "due": "2027-09-28T14:00:00-05:00",
-   "snippet": "The City of Folly Beach seeks proposals for a Short-Term Rental Ordinance Study to evaluate the impacts of proposed ordinance amendments. The selected vendor will meet with City Council before and after the study to define amendments, establish data sources, a",
-   "desc": "The City of Folly Beach seeks proposals for a Short-Term Rental Ordinance Study to evaluate the impacts of proposed ordinance amendments. The selected vendor will meet with City Council before and after the study to define amendments, establish data sources, and review findings. The project also includes consultation with City staff and review of the City\u2019s short-term rental regulatory history.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://cityoffollybeach.com/departments/finance/rfp___rfq.php",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 34,
-   "why": [
-    "Keywords: study",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
    "id": "SUBNET-ieua-business-continuity-disaster-recovery-plan-services-otics-resilience-sme-waterwastewater",
    "src": "SUBNET",
    "title": "IEUA Business Continuity & Disaster Recovery Plan Services - OT/ICS Resilience SME (Water/Wastewater)",
@@ -2887,6 +2166,47 @@
    "prime": "Orbis Novitas Solutions, Inc. (ONSI)",
    "start": "2027-01-15T00:00:00-05:00",
    "url": "https://legacy.sba.gov/opportunity/ieua-business-continuity-disaster-recovery-plan-services-otics-resilience-sme-waterwastewater",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 34,
+   "why": [
+    "Secondary NAICS 541690"
+   ],
+   "relevant": true,
+   "sol_type": "subcontract"
+  },
+  {
+   "id": "SUBNET-inland-empire-utilities-agency-chino-basin-program-aquifer-replenishing-facilities-design-project",
+   "src": "SUBNET",
+   "title": "Inland Empire Utilities Agency - Chino Basin Program Aquifer Replenishing Facilities Design Project, Project Number EN25022.02 JV-26-013",
+   "sol": "",
+   "type": "",
+   "dept": "SBA SubNet",
+   "agency": "Ardurra Group, Inc.",
+   "office": "California",
+   "posted": "",
+   "due": "2027-01-21T00:00:00-05:00",
+   "snippet": "Ardurra is seeking qualified businesses to provide subcontracting services for the Inland Empire Utilities Agency Chino Basin Program Aquifer Replenishing Facilities Design (Project EN25022.02), located in San Bernardino County, California.",
+   "desc": "Ardurra is seeking qualified businesses to provide subcontracting services for the Inland Empire Utilities Agency Chino Basin Program Aquifer Replenishing Facilities Design (Project EN25022.02), located in San Bernardino County, California.",
+   "category": "Subcontracting",
+   "naics": [
+    "541690"
+   ],
+   "set_aside": "",
+   "prime": "Ardurra Group, Inc.",
+   "start": "",
+   "url": "https://legacy.sba.gov/opportunity/inland-empire-utilities-agency-chino-basin-program-aquifer-replenishing-facilities-design-project",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -3304,45 +2624,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV123896",
-   "src": "VA",
-   "title": "End User Computing (EUC) Services",
-   "sol": "Request for Proposals 123896",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Information Technologies Agency",
-   "office": "7325 Beaufont Springs DriveRichmond, VA 23225",
-   "posted": "2026-12-18T15:54:07.807Z",
-   "due": "2027-01-06T16:00:00Z",
-   "snippet": "The Virginia IT Agency (VITA), on behalf of the Commonwealth of Virginia (Commonwealth), is seeking a supplier to deliver enterprise-wide, next generation End User Computing (EUC) Services to Virginia Executive Branch agencies and other public bodies. VITA is ",
-   "desc": "The Virginia IT Agency (VITA), on behalf of the Commonwealth of Virginia (Commonwealth), is seeking a supplier to deliver enterprise-wide, next generation End User Computing (EUC) Services to Virginia Executive Branch agencies and other public bodies. VITA is looking for a strategic partnership offering fully managed, secure, and compliant end-user services, while also providing flexibility to support management of both supplier-owned devices and Commonwealth-owned/leased devices. Additionally, VITA is also seeking supplier input on simplification of device offerings and other available transformative efforts that modernize the environment while containing costs. VITA will maintain a supplier-delivered End User Computing (EUC) model that builds on the current service framework at Commencement, through optimizing and modernizing services to align with current capabilities, demand, and operational realities. The Supplier will provide end-to-end service delivery, including device support, software support, troubleshooting, lifecycle management, and required financial and asset tracking processes (e.g., CMDB, GASB compliance) for all devices/workstations. Suppliers may propose value-added or premium services as optional capabilities available to agencies. During the life of the contract, Supplier will propose to VITA continual improvement of service/device offerings while meeting Customer needs and requirements, focusing on service quality, operational efficiency, and customer ex",
-   "category": "Non-professional Services - Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 31,
-   "why": [
-    "Keywords: strategic",
-    "Category: Non-professional Services - Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
    "id": "VA-IV132788",
    "src": "VA",
    "title": "2026-005 Telecom Shelter Inspection",
@@ -3377,6 +2658,45 @@
    "why": [
     "Keywords: consulting",
     "Category: Professional Services"
+   ],
+   "relevant": true,
+   "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV123896",
+   "src": "VA",
+   "title": "End User Computing (EUC) Services",
+   "sol": "Request for Proposals 123896",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Virginia Information Technologies Agency",
+   "office": "7325 Beaufont Springs DriveRichmond, VA 23225",
+   "posted": "2026-12-22T11:22:46.920Z",
+   "due": "2027-01-06T16:00:00Z",
+   "snippet": "The Virginia IT Agency (VITA), on behalf of the Commonwealth of Virginia (Commonwealth), is seeking a supplier to deliver enterprise-wide, next generation End User Computing (EUC) Services to Virginia Executive Branch agencies and other public bodies. VITA is ",
+   "desc": "The Virginia IT Agency (VITA), on behalf of the Commonwealth of Virginia (Commonwealth), is seeking a supplier to deliver enterprise-wide, next generation End User Computing (EUC) Services to Virginia Executive Branch agencies and other public bodies. VITA is looking for a strategic partnership offering fully managed, secure, and compliant end-user services, while also providing flexibility to support management of both supplier-owned devices and Commonwealth-owned/leased devices. Additionally, VITA is also seeking supplier input on simplification of device offerings and other available transformative efforts that modernize the environment while containing costs. VITA will maintain a supplier-delivered End User Computing (EUC) model that builds on the current service framework at Commencement, through optimizing and modernizing services to align with current capabilities, demand, and operational realities. The Supplier will provide end-to-end service delivery, including device support, software support, troubleshooting, lifecycle management, and required financial and asset tracking processes (e.g., CMDB, GASB compliance) for all devices/workstations. Suppliers may propose value-added or premium services as optional capabilities available to agencies. During the life of the contract, Supplier will propose to VITA continual improvement of service/device offerings while meeting Customer needs and requirements, focusing on service quality, operational efficiency, and customer ex",
+   "category": "Non-professional Services - Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 31,
+   "why": [
+    "Keywords: strategic",
+    "Category: Non-professional Services - Technology"
    ],
    "relevant": true,
    "sol_type": "rfp"
@@ -3499,22 +2819,22 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SC-n/a-Chester Metropolitan District",
-   "src": "SC",
-   "title": "RFQ: Safety Program Support Services & Training",
-   "sol": "n/a",
+   "id": "NC-73-RFP-00784",
+   "src": "NC",
+   "title": "Campaign Performance and Furure Readiness Assessment",
+   "sol": "73-RFP-00784",
    "type": "",
-   "dept": "South Carolina",
-   "agency": "Chester Metropolitan District",
+   "dept": "North Carolina",
+   "agency": "WESTERN CAROLINA UNIVERSITY",
    "office": "",
-   "posted": "2026-12-16T00:00:00-05:00",
-   "due": "2027-02-18T14:00:00-05:00",
-   "snippet": "The Chester Metropolitan District (CMD) is soliciting Qualifications from qualified professional consulting firms to develop and update the safety programs as needed, provide District employee trainings, and any miscellaneous safety support services.",
-   "desc": "The Chester Metropolitan District (CMD) is soliciting Qualifications from qualified professional consulting firms to develop and update the safety programs as needed, provide District employee trainings, and any miscellaneous safety support services.",
-   "category": "Consultant/Professional",
+   "posted": "2026-12-22T00:00:00-05:00",
+   "due": "2027-01-19T14:00:00-05:00",
+   "snippet": "Western Carolina University seeks an experienced philanthropic consulting firm to conduct an independent, comprehensive assessment of its most recently completed fundraising campaign and evaluate the University's readiness for its next comprehensive campaign. ",
+   "desc": "Western Carolina University seeks an experienced philanthropic consulting firm to conduct an independent, comprehensive assessment of its most recently completed fundraising campaign and evaluate the University's readiness for its next comprehensive campaign. Findings and recommendations will inform strategic planning, resource allocation and future fundraising initiatives.",
+   "category": "",
    "naics": [],
    "set_aside": "",
-   "url": "https://chestermetrosc.com/2026/12/safetyrfq/",
+   "url": "https://evp.nc.gov/solicitations/details/?id=9dfdbd7e-4afe-f111-a2d0-001dd80d92a5",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -3530,125 +2850,10 @@
    "out": false,
    "score": 31,
    "why": [
-    "Keywords: consulting",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
-  },
-  {
-   "id": "SC-n/a-City of Folly Beach",
-   "src": "SC",
-   "title": "RFP 09-26 CITY OF FOLLY BEACH LOBBYING SERVICES",
-   "sol": "n/a",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "City of Folly Beach",
-   "office": "",
-   "posted": "2026-12-10T00:00:00-05:00",
-   "due": "2026-12-29T14:00:00-05:00",
-   "snippet": "The City of Folly Beach invites proposals from qualified firms to provide state-level legislative monitoring, advocacy, reporting, and analysis. Areas of interest include beach preservation, short-term rentals, taxation, permitting, home rule, transportation, ",
-   "desc": "The City of Folly Beach invites proposals from qualified firms to provide state-level legislative monitoring, advocacy, reporting, and analysis. Areas of interest include beach preservation, short-term rentals, taxation, permitting, home rule, transportation, and public infrastructure. Proposals are due December 29, 2026, by 2:00 p.m. For bid documents or submission information, contact Wes Graham at wgraham@follybeach.gov or (843) 588-2447.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://cityoffollybeach.com/departments/finance/rfp___rfq.php",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 31,
-   "why": [
-    "Keywords: analysis",
-    "Category: Consultant/Professional"
+    "Keywords: strategic plan, strategic, assessment, consulting"
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "SC-02-Save Our Saluda",
-   "src": "SC",
-   "title": "Upper Saluda Watershed Contaminated Debris (Trash) Removal",
-   "sol": "02",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Save Our Saluda",
-   "office": "",
-   "posted": "2026-12-09T00:00:00-05:00",
-   "due": "2027-01-07T17:00:00-05:00",
-   "snippet": "Save Our Saluda is seeking an experienced contractor to remove contaminated debris (river trash) from streams and rivers within the Upper Saluda Watershed. The scope of work comprises field assessments to confirm/identify priority cleanup reaches, access point",
-   "desc": "Save Our Saluda is seeking an experienced contractor to remove contaminated debris (river trash) from streams and rivers within the Upper Saluda Watershed. The scope of work comprises field assessments to confirm/identify priority cleanup reaches, access points, and staging areas, as well as the subsequent removal and disposal of trash. The contractor will manage and execute the removal, hauling, and proper disposal of all river trash. Contaminated debris does not include woody debris.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.saveoursaluda.org/projects/ec-sdc-grant.html",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 31,
-   "why": [
-    "Keywords: assessment",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-WRCOG GSATS 2026-1-Waccamaw Regional Council of G",
-   "src": "SC",
-   "title": "WRCOG / GSATS 2050 Metropolitan Transportation Plan (MTP)",
-   "sol": "WRCOG GSATS 2026-1",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Waccamaw Regional Council of Governments",
-   "office": "",
-   "posted": "2026-11-25T00:00:00-05:00",
-   "due": "2027-01-07T13:00:00-05:00",
-   "snippet": "WRCOG/GSATS is seeking interest to provide NCDOT Work Code 00261 services for the 2050 MTP. Including update of the GSATS travel demand model; ITE code-based land use forecasting, including Williamsburg County; conversion of ITE code-based forecasts to socioec",
-   "desc": "WRCOG/GSATS is seeking interest to provide NCDOT Work Code 00261 services for the 2050 MTP. Including update of the GSATS travel demand model; ITE code-based land use forecasting, including Williamsburg County; conversion of ITE code-based forecasts to socioeconomic forecasts for statewide model inputs; update of the Congestion Management Process (CMP); performance measures; Safety Action Plan update; public involvement; project prioritization; financial planning; and final MTP documentation.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://wrcog.org/about_wrcog/solicitations.php",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 31,
-   "why": [
-    "Keywords: plan update",
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "VA-IV18539",
@@ -3953,44 +3158,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV132149",
-   "src": "VA",
-   "title": "IFB 27-096-4342 USP Oxygen Cylinder Rental, Delivery, and Exchange Services",
-   "sol": "Invitation for Bids 132149",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "City of Chesapeake",
-   "office": "City of Chesapeake Fire Department ",
-   "posted": "2026-11-24T07:55:34.627Z",
-   "due": "2026-12-29T14:00:00Z",
-   "snippet": "The City of Chesapeake is soliciting quotations from qualified vendors to provide the Chesapeake Fire Department (CFD) with United States Pharmacopeial (USP) Oxygen Cylinder Rental, Delivery and Exchange Services. Full Solicitation Can Be Viewed on OpenGov: ht",
-   "desc": "The City of Chesapeake is soliciting quotations from qualified vendors to provide the Chesapeake Fire Department (CFD) with United States Pharmacopeial (USP) Oxygen Cylinder Rental, Delivery and Exchange Services. Full Solicitation Can Be Viewed on OpenGov: https://procurement.opengov.com/portal/cityofchesapeakeva/projects/315231",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "VA-IV132359",
@@ -4563,44 +3730,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV132957",
-   "src": "VA",
-   "title": "Hotel Lodging in Wytheville, VA for 20 people July 2027",
-   "sol": "Quick Quote 132957",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "office": "Wytheville, VA",
-   "posted": "2026-12-10T17:21:51.767Z",
-   "due": "2026-12-29T17:00:00Z",
-   "snippet": "Important: This is contingent on federal funding which will be confirmed on or before December 11, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Wytheville, VA for two (2) nights for approximately 20 people (estimated). Th",
-   "desc": "Important: This is contingent on federal funding which will be confirmed on or before December 11, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Wytheville, VA for two (2) nights for approximately 20 people (estimated). The final attendee count will be confirmed prior to the event. Hotel in Wytheville, VA should be less than one (1) mile from Wytheville Community College - 1000 East Main Street, Wytheville, VA 24382. Read the Scope of Services and the Terms & Conditions documents carefully for details.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
-  },
-  {
    "id": "VA-IV133026",
    "src": "VA",
    "title": "2 -Step IFB 161401 TOD Support Services Contract",
@@ -4637,44 +3766,6 @@
    ],
    "relevant": true,
    "sol_type": "other"
-  },
-  {
-   "id": "VA-IV133092",
-   "src": "VA",
-   "title": "Hotel Lodging in Lynchburg, VA for 15 people June 2027",
-   "sol": "Quick Quote 133092",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "office": "Lynchburg, VA",
-   "posted": "2026-12-14T18:40:25.033Z",
-   "due": "2026-12-29T17:00:00Z",
-   "snippet": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Lynchburg, VA for two (2) nights (6/6/2027 & 6/7/2027) for approximately 15 people (est",
-   "desc": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Lynchburg, VA for two (2) nights (6/6/2027 & 6/7/2027) for approximately 15 people (estimated). The final attendee count will be confirmed prior to the event. Hotel in Lynchburg, VA should be within walking distance (2 - 3 blocks) of Church St. and Commerce Street. Read the Scope of Services and the Terms & Conditions documents carefully for details.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
   },
   {
    "id": "VA-IV132972",
@@ -4903,44 +3994,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV133218",
-   "src": "VA",
-   "title": "Lynchburg, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in June 2027",
-   "sol": "Quick Quote 133218",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "office": "Lynchburg, VA",
-   "posted": "2026-12-16T14:42:31.933Z",
-   "due": "2026-12-29T17:00:00Z",
-   "snippet": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Lynchburg, ",
-   "desc": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Lynchburg, VA for approximately 20 people (estimated) for two days in June 2027. The final attendee count will be confirmed 3 days prior to the event. Meals, beverages, etc. will need to be delivered to 3405 Old Fellows Rd, Lynchburg, VA 24501. Read the Scope of Services and Terms & Conditions documents carefully for details.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
   },
   {
    "id": "VA-IV133222",
@@ -5285,44 +4338,6 @@
    "sol_type": "other"
   },
   {
-   "id": "VA-IV132683",
-   "src": "VA",
-   "title": "IFB161389 Asphalt Patching Services Appomattox Res",
-   "sol": "Invitation for Bids 132683",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Appomattox Residency",
-   "posted": "2026-12-17T11:59:15.290Z",
-   "due": "2026-12-29T14:00:00Z",
-   "snippet": "Asphalt Patching Services Appomattox Residency",
-   "desc": "Asphalt Patching Services Appomattox Residency",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
    "id": "VA-IV133308",
    "src": "VA",
    "title": "BVA #220820797EC Patient Transportation Services",
@@ -5397,44 +4412,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV131942",
-   "src": "VA",
-   "title": "RFQ 717035: Carpet Cleaning, Hard Floor Maintenance, and Restoration Cleaning Services",
-   "sol": "Invitation for Bids 131942",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "County of Loudoun",
-   "office": "Loudoun County",
-   "posted": "2026-12-18T10:26:11.083Z",
-   "due": "2026-12-29T16:00:00Z",
-   "snippet": "ATTENTION: Visit www.loudoun.gov/bids to download the solicitation for full details on the submission process. Online responses in EVA will not be accepted or considered. The intent of this Invitation for Bid (IFB) is for the County of Loudoun, Virginia (Count",
-   "desc": "ATTENTION: Visit www.loudoun.gov/bids to download the solicitation for full details on the submission process. Online responses in EVA will not be accepted or considered. The intent of this Invitation for Bid (IFB) is for the County of Loudoun, Virginia (County) to obtain firm fixed pricing from qualified and experienced firms to provide comprehensive carpet cleaning, hard\u00e2\u0080\u0091floor maintenance, and small\u00e2\u0080\u0091scale, non\u00e2\u0080\u0091hazardous restoration cleaning services at County\u00e2\u0080\u0091owned and leased facilities listed on Exhibit A of this IFB and may include additional County sites as requested.The County intends to award one (1) contract as a result of this IFB.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
   },
   {
    "id": "VA-IV133355",
@@ -5855,6 +4832,44 @@
    "sol_type": "other"
   },
   {
+   "id": "VA-IV133543",
+   "src": "VA",
+   "title": "161416 NOVA Lowboy Equipment Hauling Services",
+   "sol": "Invitation for Bids 133543",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Virginia Department of Transportation",
+   "office": "Arlington, Fairfax, Loudoun and Prince William Counties",
+   "posted": "2026-12-22T11:17:46.780Z",
+   "due": "2027-01-15T10:00:00Z",
+   "snippet": "VDOT is soliciting bids from qualified firms to provide Lowboy Equipment Hauling Services within Arlington, Fairfax, Loudoun, and Prince William County in VDOT's Northern Virginia District on an as needed basis.",
+   "desc": "VDOT is soliciting bids from qualified firms to provide Lowboy Equipment Hauling Services within Arlington, Fairfax, Loudoun, and Prince William County in VDOT's Northern Virginia District on an as needed basis.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 27,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "other"
+  },
+  {
    "id": "VA-IV132160",
    "src": "VA",
    "title": "RFP-26-27-033-Redevelopment for 230 South Ridge Street",
@@ -5891,6 +4906,82 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV132396",
+   "src": "VA",
+   "title": "A/E Services for Construct New Pharmacy Office and Cold Storage",
+   "sol": "Request for Proposals 132396",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Department of General Services",
+   "office": "Hanover, VA",
+   "posted": "2026-12-22T14:03:33.743Z",
+   "due": "2027-01-22T16:00:00Z",
+   "snippet": "The purpose of this RFP is to solicit proposals with the intent to enter into a contract through competitive negotiations for the professional services of an Architectural/Engineering firm, authorized to do business in the Commonwealth of Virginia, with experi",
+   "desc": "The purpose of this RFP is to solicit proposals with the intent to enter into a contract through competitive negotiations for the professional services of an Architectural/Engineering firm, authorized to do business in the Commonwealth of Virginia, with experience in the design of a new independent office building that\u00e2\u0080\u0099s contains a pharmacy and non-restricted manufacturer area with large cold storage.",
+   "category": "Professional Services",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 27,
+   "why": [
+    "Category: Professional Services"
+   ],
+   "relevant": true,
+   "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV132681",
+   "src": "VA",
+   "title": "IFB 161360 Equipment with operator - Bridge",
+   "sol": "Invitation for Bids 132681",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Virginia Department of Transportation",
+   "office": "Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties.",
+   "posted": "2026-12-22T15:54:21.477Z",
+   "due": "2027-01-04T10:00:00Z",
+   "snippet": "Equipment with operator for the Bridge Division of the Bristol District (Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties).",
+   "desc": "Equipment with operator for the Bridge Division of the Bristol District (Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties).",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 27,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "other"
   },
   {
    "id": "VA-IV121672",
@@ -6235,44 +5326,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV132434",
-   "src": "VA",
-   "title": "Sanitary Sewer Engineering Services",
-   "sol": "Request for Proposals 132434",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Town of Herndon",
-   "office": "Town of Herndon",
-   "posted": "2026-12-02T11:33:31.747Z",
-   "due": "2027-01-08T11:00:00Z",
-   "snippet": "The purpose of this Request for Proposals (RFP) is to solicit proposals from qualified licensed firms for Water and Sanitary Sewer Utility Engineering Services, through professional services competitive negotiation, to assist with the operation, maintenance, p",
-   "desc": "The purpose of this Request for Proposals (RFP) is to solicit proposals from qualified licensed firms for Water and Sanitary Sewer Utility Engineering Services, through professional services competitive negotiation, to assist with the operation, maintenance, planning, and improvement of the Town\u00e2\u0080\u0099s water distribution and sanitary sewer collection systems. Proposal shall be submitted electronically via the Town of Herndon's eProcurement Portal (OpenGov). Do not attempt to submit a proposal via eVA as we use eVA for advertising only.",
-   "category": "Professional Services",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Professional Services"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
    "id": "VA-IV128279",
    "src": "VA",
    "title": "RFP#185-26 Intrusion, Monitoring & Security Camera Systems",
@@ -6499,44 +5552,6 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV132478",
-   "src": "VA",
-   "title": "IFB 161354 Traffic Signal Maintenance",
-   "sol": "Invitation for Bids 132478",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Staunton District",
-   "posted": "2026-12-08T15:04:53.200Z",
-   "due": "2026-12-29T14:00:00Z",
-   "snippet": "VDOT is soliciting sealed bids from qualified firms to provide traffic signal maintenance services, including furnishing and installing traffic signal components, to support the operation and maintenance of traffic signal systems within the eleven counties of ",
-   "desc": "VDOT is soliciting sealed bids from qualified firms to provide traffic signal maintenance services, including furnishing and installing traffic signal components, to support the operation and maintenance of traffic signal systems within the eleven counties of the Staunton District",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "VA-IV132754",
@@ -6917,44 +5932,6 @@
    ],
    "relevant": true,
    "sol_type": "other"
-  },
-  {
-   "id": "VA-IV132997",
-   "src": "VA",
-   "title": "Wytheville, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in July 2027",
-   "sol": "Quick Quote 132997",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Commonwealth's Attorneys' Services Council",
-   "office": "Wytheville, VA",
-   "posted": "2026-12-14T18:01:58.897Z",
-   "due": "2026-12-29T17:00:00Z",
-   "snippet": "Important: This is contingent on federal funding which will be confirmed on or before December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to W",
-   "desc": "Important: This is contingent on federal funding which will be confirmed on or before December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Wytheville, VA for approximately 20 people (estimated) for two days in July 2027. The final attendee count will be confirmed 3 days prior to the event. Meals, beverages, etc. will need to be delivered to Wytheville Community College - 1000 East Main Street, Wytheville, VA. Read the Scope of Services and Terms & Conditions documents carefully for details.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
   },
   {
    "id": "VA-IV132967",
@@ -7679,44 +6656,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV132778",
-   "src": "VA",
-   "title": "IFB#161323 Enhanced Operations - Snow Removal",
-   "sol": "Invitation for Bids 132778",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Roanoke and Botetourt Counties in VDOTs Salem District",
-   "posted": "2026-12-18T14:15:54.680Z",
-   "due": "2026-12-29T13:00:00Z",
-   "snippet": "The Virginia Department of Transportation (herein referred to as VDOT) is soliciting bids from qualified firms to provide various types of equipment with experienced and drivers/operators to perform Snow and Ice Removal operations on an as needed basis on VDOT",
-   "desc": "The Virginia Department of Transportation (herein referred to as VDOT) is soliciting bids from qualified firms to provide various types of equipment with experienced and drivers/operators to perform Snow and Ice Removal operations on an as needed basis on VDOT maintained portions of limited access primaries and interstates throughout Roanoke and Botetourt Counties in VDOTs Salem District.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
    "id": "VA-IV132196",
    "src": "VA",
    "title": "ITB SOL1384 Demolition and Floodplain Restoration - 1941 & 1953 Franklin Rd SW",
@@ -7983,22 +6922,23 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SC-2026-2803-Cutler Jewish Day School (SLED",
-   "src": "SC",
-   "title": "Chabad Lubavitch of Myrtle Beach (2803) Contract Security",
-   "sol": "2026-2803",
+   "id": "VA-IV132434",
+   "src": "VA",
+   "title": "Water and Sanitary Sewer Engineering Services",
+   "sol": "Request for Proposals 132434",
    "type": "",
-   "dept": "South Carolina",
-   "agency": "Cutler Jewish Day School (SLED GRANT)",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-07T13:00:00-05:00",
-   "snippet": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "desc": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "category": "Consultant/Professional",
+   "dept": "Virginia",
+   "agency": "Town of Herndon",
+   "office": "Town of Herndon",
+   "posted": "2026-12-22T11:17:07.050Z",
+   "due": "2027-01-08T11:00:00Z",
+   "snippet": "The purpose of this Request for Proposals (RFP) is to solicit proposals from qualified licensed firms for Water and Sanitary Sewer Utility Engineering Services, through professional services competitive negotiation, to assist with the operation, maintenance, p",
+   "desc": "The purpose of this Request for Proposals (RFP) is to solicit proposals from qualified licensed firms for Water and Sanitary Sewer Utility Engineering Services, through professional services competitive negotiation, to assist with the operation, maintenance, planning, and improvement of the Town\u00e2\u0080\u0099s water distribution and sanitary sewer collection systems. Proposal shall be submitted electronically via the Town of Herndon's eProcurement Portal (OpenGov). Do not attempt to submit a proposal via eVA as we use eVA for advertising only.",
+   "category": "Professional Services",
+   "va_small": "",
    "naics": [],
    "set_aside": "",
-   "url": "https://docs.google.com/document/d/1c9p9KnpniycEP7wCG5ENj1hHKkTenNQFQk7J1oIdSSA/edit?usp=sharing",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -8014,28 +6954,105 @@
    "out": false,
    "score": 27,
    "why": [
-    "Category: Consultant/Professional"
+    "Category: Professional Services"
+   ],
+   "relevant": true,
+   "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV133591",
+   "src": "VA",
+   "title": "RFP 27-004 CIP Governance & Project Management",
+   "sol": "Request for Proposals 133591",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Town of Warrenton",
+   "office": "See attached.",
+   "posted": "2026-12-22T11:01:03.603Z",
+   "due": "2027-01-22T13:00:00Z",
+   "snippet": "The Town of Warrenton (Town) seeks proposals from qualified firms for two (2) complementary scopes of capital improvement program (CIP) services: (1) CIP Design and Governance; and (2) Ongoing Capital Portfolio and Project Management Services. Offerors may pro",
+   "desc": "The Town of Warrenton (Town) seeks proposals from qualified firms for two (2) complementary scopes of capital improvement program (CIP) services: (1) CIP Design and Governance; and (2) Ongoing Capital Portfolio and Project Management Services. Offerors may propose on Scope 1, Scope 2, or both. The Town will evaluate each scope independently and may award separate contracts to different firms, both scopes to one (1) firm, or multiple contracts as permitted by applicable procurement requirements.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 27,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV133579",
+   "src": "VA",
+   "title": "Request for Fire Alarm Inspections, Service, and Maintenance",
+   "sol": "Invitation for Bids 133579",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "City of Virginia Beach",
+   "office": "Virginia Beach, VA",
+   "posted": "2026-12-22T09:48:21.137Z",
+   "due": "2027-01-26T15:00:00Z",
+   "snippet": "Request for Fire Alarm Inspections, Service, and Maintenance",
+   "desc": "Request for Fire Alarm Inspections, Service, and Maintenance",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 27,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
    "sol_type": "other"
   },
   {
-   "id": "SC-2026-615-Cutler Jewish Day School (SLED",
-   "src": "SC",
-   "title": "Chabad Lubavitch of Myrtle Beach (615) Contract Security",
-   "sol": "2026-615",
+   "id": "VA-IV133604",
+   "src": "VA",
+   "title": "BEN-27-038 Employment & Training for Temporary Assistance for Needy Families and Income Eligible Individuals with Dependent Children",
+   "sol": "Request for Proposals 133604",
    "type": "",
-   "dept": "South Carolina",
-   "agency": "Cutler Jewish Day School (SLED GRANT)",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-04T13:00:00-05:00",
-   "snippet": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "desc": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "category": "Consultant/Professional",
+   "dept": "Virginia",
+   "agency": "Department of Social Services",
+   "office": "Commonwealth of Virginia",
+   "posted": "2026-12-22T13:36:06.810Z",
+   "due": "2027-02-10T15:00:00Z",
+   "snippet": "The purpose of this Request for Proposal (\u00e2\u0080\u009cRFP\u00e2\u0080\u009d) is to solicit sealed proposals from Employment and Training service providers to establish a Contract through competitive negotiation for the purchase of proven service approaches and strategies that help cu",
+   "desc": "The purpose of this Request for Proposal (\u00e2\u0080\u009cRFP\u00e2\u0080\u009d) is to solicit sealed proposals from Employment and Training service providers to establish a Contract through competitive negotiation for the purchase of proven service approaches and strategies that help current and former participants of Temporary Assistance for Needy Families (TANF) and individuals with dependent children whose income is at or below 200% of the federal poverty level to prepare to obtain and retain employment, progress toward a career path and wage growth. Proven service is defined as evidence based innovative types of practices.\u00e2\u0080\u00af",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
    "naics": [],
    "set_aside": "",
-   "url": "https://docs.google.com/document/d/1PcX0nKzcC5LwOqGOxdFFAbklcNaeDL8Uent8g5DkugI/edit?usp=sharing",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -8051,269 +7068,10 @@
    "out": false,
    "score": 27,
    "why": [
-    "Category: Consultant/Professional"
+    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-2026-2817-Cutler Jewish Day School (SLED",
-   "src": "SC",
-   "title": "Chabad Lubavitch of Myrtle Beach (2817) Contract Security",
-   "sol": "2026-2817",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Cutler Jewish Day School (SLED GRANT)",
-   "office": "",
-   "posted": "2026-12-21T00:00:00-05:00",
-   "due": "2027-01-04T13:00:00-05:00",
-   "snippet": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "desc": "We are in search for a licensed and insured contract security company who can provide armed security services.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://docs.google.com/document/d/1eG4S5ilht-cUoKB-bQv9n81Grr4v-J_e1xjhkOV4SVU/edit?usp=sharing",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-2027-36-Town of Bluffton",
-   "src": "SC",
-   "title": "Buck Island Road Professional Design Services RFQu",
-   "sol": "2027-36",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Town of Bluffton",
-   "office": "",
-   "posted": "2026-12-10T00:00:00-05:00",
-   "due": "2027-01-25T14:00:00-05:00",
-   "snippet": "The Town is searching for a design team with demonstrated experience delivering park and recreation projects. Professional disciplines required to complete the design services include landscape architecture, civil engineering, architecture, structural engineer",
-   "desc": "The Town is searching for a design team with demonstrated experience delivering park and recreation projects. Professional disciplines required to complete the design services include landscape architecture, civil engineering, architecture, structural engineering, mechanical, electrical and plumbing and may require other specialized expertise in playground design, environmental permitting and wetland boardwalk construction. The target start date: Mar/Apr 2027",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://www.townofbluffton.sc.gov/248/Purchasing-Center",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-RC-829-P-27-Richland County",
-   "src": "SC",
-   "title": "Business Personal Property Tax",
-   "sol": "RC-829-P-27",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Richland County",
-   "office": "",
-   "posted": "2026-12-09T00:00:00-05:00",
-   "due": "2027-01-11T15:00:00-05:00",
-   "snippet": "Richland County is seeking electronic proposals from qualified and experienced firms to provide professional collection services for delinquent business personal property taxes owed to the County. The selected Firm shall provide comprehensive collection servic",
-   "desc": "Richland County is seeking electronic proposals from qualified and experienced firms to provide professional collection services for delinquent business personal property taxes owed to the County. The selected Firm shall provide comprehensive collection services designed to maximize the recovery of delinquent business personal property taxes while maintaining compliance with all applicable federal, state, and local laws, regulations, ordinances, County policies, and procedures.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://procurement.opengov.com/portal/richlandcountysc/projects/299625",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-PEBA0492026-SC Public Employee Benefit Aut",
-   "src": "SC",
-   "title": "Group Life, Optional Life and Accidental Death &Dismemberment Insurance for State Employees",
-   "sol": "PEBA0492026",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "SC Public Employee Benefit Authority (PEBA)",
-   "office": "",
-   "posted": "2026-11-23T00:00:00-05:00",
-   "due": "2027-01-12T11:00:00-05:00",
-   "snippet": "PEBA is seeking a single vendor (insurer) to provide a Basic Life Insurance, Optional Life Insurance and Dependent Life Insurance Program with Accidental Death and Dismemberment coverage. PEBA will not consider bids submitted by agents or brokers.",
-   "desc": "PEBA is seeking a single vendor (insurer) to provide a Basic Life Insurance, Optional Life Insurance and Dependent Life Insurance Program with Accidental Death and Dismemberment coverage. PEBA will not consider bids submitted by agents or brokers.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://procurement.sc.gov/doing-biz/bid-ops/peba",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-BLEC 2026 01-Readvertised-Brookland-Lakeview Empowerment",
-   "src": "SC",
-   "title": "Four Exterior Metal Doors",
-   "sol": "BLEC 2026 01-Readvertised",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Brookland-Lakeview Empowerment Center",
-   "office": "",
-   "posted": "2026-11-16T00:00:00-05:00",
-   "due": "2026-12-29T17:00:00-05:00",
-   "snippet": "Brookland-Lakeview Empowerment Center (BLEC) requests proposals from qualified contractors for the following work at 1218 Batchelor\r\nStreet West Columbia SC 29169. Removal and replacement of four exterior wooden doors with secure metal door assemblies, includi",
-   "desc": "Brookland-Lakeview Empowerment Center (BLEC) requests proposals from qualified contractors for the following work at 1218 Batchelor\r\nStreet West Columbia SC 29169. Removal and replacement of four exterior wooden doors with secure metal door assemblies, including\r\nhardware, installation, finishing and testing.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://brooklandlakeview.org/bid-opportunities/",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-#2027-002-Waccamaw Regional Transportati",
-   "src": "SC",
-   "title": "Request for Qualifications",
-   "sol": "#2027-002",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Waccamaw Regional Transportation Authority",
-   "office": "",
-   "posted": "2026-11-13T00:00:00-05:00",
-   "due": "2027-01-08T12:00:00-05:00",
-   "snippet": "Waccamaw Regional Transportation Authority, doing business as Coast RTA, seeks statements of qualifications from qualified firms to develop and support implementation of a Bus Stop Development Program for its fixed route service area in Horry and Georgetown Co",
-   "desc": "Waccamaw Regional Transportation Authority, doing business as Coast RTA, seeks statements of qualifications from qualified firms to develop and support implementation of a Bus Stop Development Program for its fixed route service area in Horry and Georgetown Counties, South Carolina",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scbo.sc.gov/online-edition?c=4-2026-12-22",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-27-02-P-Aiken County",
-   "src": "SC",
-   "title": "Aiken County Detention Center Inmate Communications Services",
-   "sol": "27-02-P",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Aiken County",
-   "office": "",
-   "posted": "2026-11-12T00:00:00-05:00",
-   "due": "2027-02-02T14:00:00-05:00",
-   "snippet": "Aiken County Government is soliciting sealed proposals from qualified vendors of inmate telephone services to provide inmate telephone equipment, mail scanning software, inmate tablets, video visitation and related services at the Aiken County Detention Center",
-   "desc": "Aiken County Government is soliciting sealed proposals from qualified vendors of inmate telephone services to provide inmate telephone equipment, mail scanning software, inmate tablets, video visitation and related services at the Aiken County Detention Center.",
-   "category": "Consultant/Professional",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://sc-aikencounty.civicplus.com/Bids.aspx",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 27,
-   "why": [
-    "Category: Consultant/Professional"
-   ],
-   "relevant": true,
-   "sol_type": "other"
+   "sol_type": "rfp"
   },
   {
    "id": "VA-IV122624",
@@ -8555,43 +7313,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "SC-GS-RFP-270101-01-University of South Carolina",
-   "src": "SC",
-   "title": "PCI/DSS Compliance Consulting, Vulnerability Scanning & Online Training Platform Services",
-   "sol": "GS-RFP-270101-01",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "University of South Carolina",
-   "office": "",
-   "posted": "2026-12-08T00:00:00-05:00",
-   "due": "2027-01-15T11:00:00-05:00",
-   "snippet": "The University of South Carolina (\u201cUniversity\u201d) is soliciting proposals from qualified contractors to provide comprehensive analysis and consulting services specific to PCI DSS standards and compliance at all campuses of the University of South Carolina. Servi",
-   "desc": "The University of South Carolina (\u201cUniversity\u201d) is soliciting proposals from qualified contractors to provide comprehensive analysis and consulting services specific to PCI DSS standards and compliance at all campuses of the University of South Carolina. Services include PCI DSS gap analysis, annual compliance-maintenance support, vulnerability scanning, and access to a contractor-hosted online PCI compliance training platform.",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://supplier.ps.sc.edu/",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 23,
-   "why": [
-    "Keywords: analysis, consulting"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
    "id": "VA-IV131767",
    "src": "VA",
    "title": "Solar Interconnection Grant",
@@ -8677,7 +7398,7 @@
    "agency": "CITY OF RALEIGH",
    "office": "",
    "posted": "2026-12-10T00:00:00-05:00",
-   "due": "2027-01-22T17:00:00-05:00",
+   "due": "2027-01-29T17:00:00-05:00",
    "snippet": "Master Services Agreement (MSA) for On-Call Professional Engineering Services: \n\nRaleigh Water requests a submittal for professional consultant engineering,\narchitectural, and surveying services. Firms may submit qualifications for any or all of\nthe six catego",
    "desc": "Master Services Agreement (MSA) for On-Call Professional Engineering Services: \n\nRaleigh Water requests a submittal for professional consultant engineering,\narchitectural, and surveying services. Firms may submit qualifications for any or all of\nthe six categories below:\n\uf0b7 Water/Reuse Distribution & Sanitary Sewer Collection\n\uf0b7 Water & Wastewater Treatment Plant\n\uf0b7 Surveying\n\uf0b7 Environmental (including Permitting), Geotechnical, Construction Materials &\nTesting (CMT), Subsurface Utility Engineering (SUE), and Blast Consulting.\n\uf0b7 Asset Management\n\uf0b7 Architectural Services",
    "category": "",
@@ -9088,6 +7809,46 @@
    "sol_type": "rfp"
   },
   {
+   "id": "VA-IV133627",
+   "src": "VA",
+   "title": "Norfolk or Virginia Beach Hotel Lodging/Conference Facility/Meals - November 2027",
+   "sol": "Quick Quote 133627",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "office": "Norfolk or Virginia Beach, VA",
+   "posted": "2026-12-22T22:51:03.150Z",
+   "due": "2027-01-14T17:00:00Z",
+   "snippet": "CASC is seeking bids from hotels ONLY (no third-parties or event planners) with on-site conference facilities, including lodging, direct meal services, and conference rooms in Norfolk or Virginia Beach, VA for a 6-day training program in November 2027 for appr",
+   "desc": "CASC is seeking bids from hotels ONLY (no third-parties or event planners) with on-site conference facilities, including lodging, direct meal services, and conference rooms in Norfolk or Virginia Beach, VA for a 6-day training program in November 2027 for approximately 45 people. The final attendee count will be confirmed prior to the event. Hotel in Norfolk or Virginia Beach, VA should have pedestrian access to dining venues, recreation activities, and services. Read the Scope of Services document carefully for details.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [
+     "Mentions in-person or on-site"
+    ],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 19,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfq_quote"
+  },
+  {
    "id": "VA-IV132237",
    "src": "VA",
    "title": "Replace Fisheries Science Research Building",
@@ -9361,22 +8122,23 @@
    "sol_type": "other"
   },
   {
-   "id": "SC-27-005-Beaufort County School Distric",
-   "src": "SC",
-   "title": "Grant Evaluation Services",
-   "sol": "27-005",
+   "id": "VA-IV133605",
+   "src": "VA",
+   "title": "RFP 27-07 Professional Engineering Services BOA",
+   "sol": "Request for Proposals 133605",
    "type": "",
-   "dept": "South Carolina",
-   "agency": "Beaufort County School District",
-   "office": "",
-   "posted": "2026-12-10T00:00:00-05:00",
-   "due": "2027-02-03T16:00:00-05:00",
-   "snippet": "The Beaufort County School District is soliciting bids in response to RFQ #27-005 Grant Evaluation Services. Responses are due by 4:00 PM EST on February 3, 2027. Specifications for RFQ #27-005 may be obtained electronically at http://beaufortschools.net (clic",
-   "desc": "The Beaufort County School District is soliciting bids in response to RFQ #27-005 Grant Evaluation Services. Responses are due by 4:00 PM EST on February 3, 2027. Specifications for RFQ #27-005 may be obtained electronically at http://beaufortschools.net (click on \u201cCommunity\u201d, \u201c Working With The District\u201d, \u201cBids & Awards\u201d) or by contacting Kaylee Yinger at Kaylee.yinger@beaufort.k12.sc.us.",
-   "category": "Services",
+   "dept": "Virginia",
+   "agency": "Upper Occoquan Service Authority",
+   "office": "14631 Compton Rd, Centreville, VA 20121",
+   "posted": "2026-12-22T14:14:15.627Z",
+   "due": "2027-02-18T14:00:00Z",
+   "snippet": "This Request for Proposal (RFP) invites written proposals to provide on-call and as-needed professional engineering services necessary for design and construction of various UOSA delivery systems and facilities improvement projects as well as other technical s",
+   "desc": "This Request for Proposal (RFP) invites written proposals to provide on-call and as-needed professional engineering services necessary for design and construction of various UOSA delivery systems and facilities improvement projects as well as other technical support as required.",
+   "category": "Professional Services",
+   "va_small": "",
    "naics": [],
    "set_aside": "",
-   "url": "https://www.bidnetdirect.com/south-carolina/beaufortcountyschooldistrict",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": true,
    "view": {
     "fails": [],
@@ -9392,195 +8154,11 @@
    "out": false,
    "score": 19,
    "why": [
-    "Keywords: evaluation"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
-  },
-  {
-   "id": "SC-GS-RFP-270081-01-University of South Carolina",
-   "src": "SC",
-   "title": "STRATEGIC TICKETING AND REVENUE OPTIMIZATION PARTNER",
-   "sol": "GS-RFP-270081-01",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "University of South Carolina",
-   "office": "",
-   "posted": "2026-12-08T00:00:00-05:00",
-   "due": "2027-01-13T11:00:00-05:00",
-   "snippet": "The University of South Carolina Athletics Department seeks proposals from qualified firms to serve as a strategic\r\nticketing and revenue optimization partner. The selected partner will collaborate with Athletics to maximize ticket-related revenue\r\nacross both",
-   "desc": "The University of South Carolina Athletics Department seeks proposals from qualified firms to serve as a strategic\r\nticketing and revenue optimization partner. The selected partner will collaborate with Athletics to maximize ticket-related revenue\r\nacross both primary and secondary markets through data-driven pricing, inventory management, and distribution strategies while\r\nprotecting brand integrity and fan experience.",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://supplier.ps.sc.edu",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 19,
-   "why": [
-    "Keywords: strategic"
+    "Category: Professional Services",
+    "Summary mentions construction"
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "SC-SRC0000087-Department of Education",
-   "src": "SC",
-   "title": "4K/5K Readiness Assessments",
-   "sol": "SRC0000087",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Education",
-   "office": "",
-   "posted": "2026-11-20T00:00:00-05:00",
-   "due": "2027-01-08T11:00:00-05:00",
-   "snippet": "4K/5K Readiness Assessments",
-   "desc": "4K/5K Readiness Assessments",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/       108",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 19,
-   "why": [
-    "Keywords: assessment"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-SRC0000071-Department of Public Health",
-   "src": "SC",
-   "title": "DPH-Turn-key Survey Teams of Long-Term Care (LTC) and Non-Long-Term Care (NLTC) and Clinical Laboratory Improvement Act (CLIA)",
-   "sol": "SRC0000071",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "Department of Public Health",
-   "office": "",
-   "posted": "2026-11-12T00:00:00-05:00",
-   "due": "2027-01-07T11:00:00-05:00",
-   "snippet": "Turnkey Survey Teams of Long-Term Care (LTC) and Non-Long-Term Care (NLTC) and Clinical Laboratory Improvement Act (CLIA)",
-   "desc": "Turnkey Survey Teams of Long-Term Care (LTC) and Non-Long-Term Care (NLTC) and Clinical Laboratory Improvement Act (CLIA)",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/        91",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 19,
-   "why": [
-    "Keywords: survey"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-SRC0000034-State Fiscal Accountability Au",
-   "src": "SC",
-   "title": "HHS- Third Party Consulting Services",
-   "sol": "SRC0000034",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "State Fiscal Accountability Authority",
-   "office": "",
-   "posted": "2026-11-09T00:00:00-05:00",
-   "due": "2027-08-05T04:00:00-05:00",
-   "snippet": "This is a fixed price bid that was originally entered under SRM Number 5400023278. If you were awarded a contract under that solicitation, you do not need to resubmit.",
-   "desc": "This is a fixed price bid that was originally entered under SRM Number 5400023278. If you were awarded a contract under that solicitation, you do not need to resubmit.",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://scpro.sc.gov/page.aspx/en/bpm/process_manage_extranet/        53",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 19,
-   "why": [
-    "Keywords: consulting"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "SC-5400025277-SFAA Procurement Services",
-   "src": "SC",
-   "title": "STC LAW ENFORCEMENT PSYCH EVALUATIONS",
-   "sol": "5400025277",
-   "type": "",
-   "dept": "South Carolina",
-   "agency": "SFAA Procurement Services",
-   "office": "",
-   "posted": "2023-05-04T00:00:00-05:00",
-   "due": "2027-03-31T11:00:00-05:00",
-   "snippet": "STC LAW ENFORCEMENT PSYCH EVALUATIONS",
-   "desc": "STC LAW ENFORCEMENT PSYCH EVALUATIONS",
-   "category": "Services",
-   "naics": [],
-   "set_aside": "",
-   "url": "http://webprod.cio.sc.gov/SCSolicitationWeb/solicitationAttachment.do?solicitnumber=5400025277",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 19,
-   "why": [
-    "Keywords: evaluation"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "NC-358-2027-017",
@@ -9655,6 +8233,43 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
+  },
+  {
+   "id": "NV-70CNR-S4100",
+   "src": "NV",
+   "title": "Composting Regulations and Permitting Analysis",
+   "sol": "70CNR-S4100",
+   "type": "",
+   "dept": "Nevada",
+   "agency": "Department of Conservation and Natural Resources",
+   "office": "",
+   "posted": "",
+   "due": "2027-01-26T14:00:00-05:00",
+   "snippet": "",
+   "desc": "Composting Regulations and Permitting Analysis",
+   "category": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4100&external=true&parentUrl=close",
+   "unconfirmed": true,
+   "view": {
+    "fails": [],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [
+     "Orals not confirmed",
+     "Eligibility not confirmed"
+    ],
+    "eligibility": "unconfirmed"
+   },
+   "out": false,
+   "score": 19,
+   "why": [
+    "Keywords: analysis"
+   ],
+   "relevant": true,
+   "sol_type": "other"
   },
   {
    "id": "VA-IV132229",
@@ -10696,45 +9311,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV132170",
-   "src": "VA",
-   "title": "ITB COVB-27-101735 Repair and Maintenance Services (Group Homes and ICFs)",
-   "sol": "Invitation for Bids 132170",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "City of Virginia Beach",
-   "office": "COVB",
-   "posted": "2026-11-24T12:42:57.837Z",
-   "due": "2026-12-29T15:00:00Z",
-   "snippet": "To view solicitation information, please visit the City of Virginia Beach's Supplier Portal: https://finance.virginiabeach.gov/purchasing/supplier-services For assistance with the supplier registration process, or to find and download solicitation documents, p",
-   "desc": "To view solicitation information, please visit the City of Virginia Beach's Supplier Portal: https://finance.virginiabeach.gov/purchasing/supplier-services For assistance with the supplier registration process, or to find and download solicitation documents, please reach out to Supplier Services at supplierportal@vbgov.com.The City of Virginia Beach Department of Human Services is soliciting bids from qualified contractors to provide maintenance and repair services for its Group Homes and Intermediate Care Facilities (ICFs) on an as-needed basis. The goal of this Invitation to Bid (ITB) is to establish a contract with the lowest responsive and responsible bidder to ensure timely and effective facility upkeep.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": true,
-   "view": {
-    "fails": [],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [
-     "Orals not confirmed",
-     "Eligibility not confirmed"
-    ],
-    "eligibility": "unconfirmed"
-   },
-   "out": false,
-   "score": 7,
-   "why": [
-    "Category: Non-professional Services - Non-Technology",
-    "Outside your services: repair"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
    "id": "VA-IV132236",
    "src": "VA",
    "title": "Western Albemarle High School HVAC Replacement",
@@ -11282,7 +9858,128 @@
    "sol_type": "rfq_quote"
   },
   {
-   "id": "SAM-fd290460e3114d27b616837d961e7f27",
+   "id": "SAM-daf69a8aa91846d8a9eea2d33ed62d7a",
+   "src": "SAM",
+   "title": "Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management services",
+   "sol": "W911YP27QA003",
+   "type": "k",
+   "dept": "DEPT OF DEFENSE",
+   "agency": "DEPT OF THE ARMY",
+   "office": "W7N3 USPFO ACTIVITY UT ARNG",
+   "posted": "2026-12-22",
+   "due": "2027-01-04T08:00:00-07:00",
+   "snippet": "",
+   "desc": "This is a combined synopsis/solicitation for commercial products or commercial services prepared in accordance with RFO FAR part 12 - \u201c Acquisition of Commercial Products and Commercial Services\u201d . This announcement constitutes the ONLY solicitation. Offers are being requested and a separate written solicitation will not be issued.\n\n Solicitation number W911YP27QA003 is issued as a request for quotation (RFQ) for Case Management Staffing support services . \n\n This acquisition IS set-aside for registered and active 8(a) small business concerns ONLY in accordance with (IAW) RFO FAR 19.108-7 \u201cCompetitive 8(a) policy\u201d paragraph (a) An acquisition offered to the SBA under the 8(a) program must be awarded on the basis of competition limited to eligible 8(a) participants when\u2014\n\n (1) There is a reasonable expectation that at least two eligible and responsible 8(a) participants will submit offers and that award can be made at a fair market price; and\n\n (2) The anticipated total value of the contract, including options, will exceed $8.5 million for acquisitions assigned manufacturing North American Industry Classification System (NAICS) codes and $5.5 million for all other acquisitions.\n\n This solicitation incorporates provisions and clauses by reference. The full text of provisions and clauses may be accessed electronically at www.acquisition.gov.\n\n (1) Line-item numbers and details: \n\n CLIN 0001 \u2013 Administrative Assistant Services\n\n subCLIN 0001AA \u2013 Ordering Period 1 \u2013 PoP: 1 FEB 202",
+   "naics": [
+    "541611"
+   ],
+   "set_aside": "8A",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/daf69a8aa91846d8a9eea2d33ed62d7a/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "8(a) set-aside you don't qualify for"
+    ],
+    "flags": [
+     "Asks for financials, resumes or past performance"
+    ],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "failed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Core NAICS 541611",
+    "Keywords: evaluation, assessment"
+   ],
+   "relevant": true,
+   "screened": "full notice",
+   "sol_type": "rfq_quote"
+  },
+  {
+   "id": "SAM-d74e107ebdc2488aaa12431a5b283e82",
+   "src": "SAM",
+   "title": "Request for Information/Market Survey Request CMH Operational History Support Services",
+   "sol": "PANDTA-27-P-0000_042201",
+   "type": "r",
+   "dept": "DEPT OF DEFENSE",
+   "agency": "DEPT OF THE ARMY",
+   "office": "W6QK ACC- DTA",
+   "posted": "2026-12-22",
+   "due": "2027-01-05T16:00:00-05:00",
+   "snippet": "",
+   "desc": "1. DESCRIPTION OF INTENT: \n\n THIS IS A REQUEST FOR INFORMATION (RFI), A MARKET SURVEY REQUEST IN SUPPORT OF THE FOLLOWING SURVEY. THIS REQUEST IS FOR PLANNING PURPOSES, AND SHALL NOT BE CONSTRUED AS A SOLICITATION ANNOUNCEMENT, INVITATION FOR BIDS, REQUEST FOR PROPOSALS/QUOTES OR AN INDICATION THAT THE GOVERNMENT WILL CONTRACT FOR THE ITEMS CONTAINED IN THIS NOTICE. INTERESTED CAPABLE VENDORS ARE INVITED TO PROVIDE RESPONSES. THE GOVERNMENT WILL NOT REIMBURSE RESPONDENTS FOR ANY COST ASSOCIATED WITH THE SUBMISSSION OF THE INFORMATION BEING REQUESTED OR REIMBURSE EXPENSES INCURRED TO THE INTERESTED PARTIES FOR REPONSES.\n\n Additionally, your response will be treated only as information for the Government to consider. As previously stated, respondents will not be entitled to payment for direct or indirect costs associated with providing information in response to this RFI/market survey and any follow-up information requests. Furthermore, this request does not constitute a solicitation for proposals or the authority to enter into negotiations to award a contract. No funds have been authorized, appropriated, or received for this effort. No solicitation document exists at this time, and calls requesting solicitation will not be answered.\n\n 2. TOPIC: \n\n The U.S. Army Center of Military History (CMH) and the Army Contracting Command - Detroit Arsenal (ACC-DTA) are conducting a market survey to identify businesses capable of providing operational history support services for the CMH l",
+   "naics": [
+    "541611"
+   ],
+   "set_aside": "",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/d74e107ebdc2488aaa12431a5b283e82/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Security clearance required"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Core NAICS 541611",
+    "Keywords: research, survey"
+   ],
+   "relevant": true,
+   "screened": "full notice",
+   "sol_type": "rfp"
+  },
+  {
+   "id": "SAM-91f18a6851c94a98ab913892c359eed0",
+   "src": "SAM",
+   "title": "PMS Modernization: Pre-RFI Discovery, Requirements, and Market Research Support",
+   "sol": "7571MN27R00001",
+   "type": "o",
+   "dept": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+   "agency": "OFFICE OF INTERGOVERNMENTAL AND EXTERNAL AFFAIRS",
+   "office": "HEALTH AND HUMAN SERVICE",
+   "posted": "2026-12-22",
+   "due": "2026-12-28T17:00:00-05:00",
+   "snippet": "",
+   "desc": "",
+   "naics": [
+    "541611"
+   ],
+   "set_aside": "",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/91f18a6851c94a98ab913892c359eed0/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Core NAICS 541611",
+    "Keywords: research, market research"
+   ],
+   "relevant": true,
+   "sol_type": "other"
+  },
+  {
+   "id": "SAM-26e7260926704686bca6176c59871895",
    "src": "SAM",
    "title": "Notice of Intent to Consolidate DEVCOM Army Research Laboratory (ARL) Administrative Support Services",
    "sol": "W911QX27RA005",
@@ -11290,7 +9987,7 @@
    "dept": "DEPT OF DEFENSE",
    "agency": "DEPT OF THE ARMY",
    "office": "W6QK ACC-APG ADELPHI",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "due": "2026-12-30T17:00:00-05:00",
    "snippet": "",
    "desc": "Notice of Intent to Consolidate DEVCOM Army Research Laboratory (ARL) Administrative Support Services \n\n Procurement Title: Enterprise Administrative, Financial, Operational, and Graphics Support Services Consolidation\n\n Please see attached Sources Sought-RFI and accompanying documents for further details.",
@@ -11299,7 +9996,7 @@
    ],
    "set_aside": "8A",
    "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/fd290460e3114d27b616837d961e7f27/view",
+   "url": "https://sam.gov/workspace/contract/opp/26e7260926704686bca6176c59871895/view",
    "unconfirmed": false,
    "view": {
     "fails": [
@@ -11319,45 +10016,6 @@
    ],
    "relevant": true,
    "screened": "full notice",
-   "sol_type": "other"
-  },
-  {
-   "id": "SAM-a5e22025ec6d4de58dcd75c50507ed0a",
-   "src": "SAM",
-   "title": "PMS Modernization: Pre-RFI Discovery, Requirements, and Market Research Support",
-   "sol": "7571MN27R00001",
-   "type": "o",
-   "dept": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
-   "agency": "OFFICE OF INTERGOVERNMENTAL AND EXTERNAL AFFAIRS",
-   "office": "HEALTH AND HUMAN SERVICE",
-   "posted": "2026-12-21",
-   "due": "2026-12-28T17:00:00-05:00",
-   "snippet": "",
-   "desc": "",
-   "naics": [
-    "541611"
-   ],
-   "set_aside": "",
-   "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/a5e22025ec6d4de58dcd75c50507ed0a/view",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Core NAICS 541611",
-    "Keywords: research, market research"
-   ],
-   "relevant": true,
    "sol_type": "other"
   },
   {
@@ -11710,48 +10368,6 @@
    "sol_type": "other"
   },
   {
-   "id": "SAM-0943b47389414270a5fa5331d40acec5",
-   "src": "SAM",
-   "title": "Combined Synopsis/Solicitation 8(a) Competitive Set-Aside for UTARNG Case Management services",
-   "sol": "W911YP27QA003",
-   "type": "k",
-   "dept": "DEPT OF DEFENSE",
-   "agency": "DEPT OF THE ARMY",
-   "office": "W7N3 USPFO ACTIVITY UT ARNG",
-   "posted": "2026-12-07",
-   "due": "2027-01-04T08:00:00-07:00",
-   "snippet": "",
-   "desc": "This is a combined synopsis/solicitation for commercial products or commercial services prepared in accordance with RFO FAR part 12 - \u201c Acquisition of Commercial Products and Commercial Services\u201d . This announcement constitutes the ONLY solicitation. Offers are being requested and a separate written solicitation will not be issued.\n\n Solicitation number W911YP27QA003 is issued as a request for quotation (RFQ) for Case Management Staffing support services . \n\n This acquisition IS set-aside for registered and active 8(a) small business concerns ONLY in accordance with (IAW) RFO FAR 19.108-7 \u201cCompetitive 8(a) policy\u201d paragraph (a) An acquisition offered to the SBA under the 8(a) program must be awarded on the basis of competition limited to eligible 8(a) participants when\u2014\n\n (1) There is a reasonable expectation that at least two eligible and responsible 8(a) participants will submit offers and that award can be made at a fair market price; and\n\n (2) The anticipated total value of the contract, including options, will exceed $8.5 million for acquisitions assigned manufacturing North American Industry Classification System (NAICS) codes and $5.5 million for all other acquisitions.\n\n This solicitation incorporates provisions and clauses by reference. The full text of provisions and clauses may be accessed electronically at www.acquisition.gov.\n\n (1) Line-item numbers and details: \n\n CLIN 0001 \u2013 Administrative Assistant Services\n\n subCLIN 0001AA \u2013 Ordering Period 1 \u2013 PoP: 1 FEB 202",
-   "naics": [
-    "541611"
-   ],
-   "set_aside": "8A",
-   "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/0943b47389414270a5fa5331d40acec5/view",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "8(a) set-aside you don't qualify for"
-    ],
-    "flags": [
-     "Asks for financials, resumes or past performance"
-    ],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "failed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Core NAICS 541611",
-    "Keywords: evaluation, assessment"
-   ],
-   "relevant": true,
-   "screened": "full notice",
-   "sol_type": "rfq_quote"
-  },
-  {
    "id": "SAM-0e0e64e60cf74d5c87bb67ddb30e542f",
    "src": "SAM",
    "title": "HR Mediation and Facilitation Services BPA",
@@ -11867,6 +10483,123 @@
    "sol_type": "other"
   },
   {
+   "id": "SAM-a2860b42c56a422a82f27dfa903ee927",
+   "src": "SAM",
+   "title": "RFI - Acquisition Security Program Support",
+   "sol": "15F06727RFI0001",
+   "type": "r",
+   "dept": "JUSTICE, DEPARTMENT OF",
+   "agency": "FEDERAL BUREAU OF INVESTIGATION",
+   "office": "DIVISION 1100",
+   "posted": "2026-12-22",
+   "due": "2027-01-08T12:00:00-07:00",
+   "snippet": "",
+   "desc": "The government anticipates Six (6) personnel are required to provide support to conduct company threat assessments (CTAs) on vendors with whom FBI does business for all procurements requiring access to classified information. The FBI requests capability statements from contractors with the capability of providing one (1) Senior Security Analyst and five (5) Security Analysts for a total of six (6) Full-Time Equivalents (FTE).",
+   "naics": [
+    "541690"
+   ],
+   "set_aside": "",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/a2860b42c56a422a82f27dfa903ee927/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Security clearance required"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Secondary NAICS 541690",
+    "Keywords: assessment"
+   ],
+   "relevant": true,
+   "screened": "full notice",
+   "sol_type": "other"
+  },
+  {
+   "id": "SAM-f99c57cb4e714389ae11d5d4d85bded3",
+   "src": "SAM",
+   "title": "R408--FY27 Mock Life Safety-Joint Commission Survey",
+   "sol": "36C24827Q0054",
+   "type": "o",
+   "dept": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+   "office": "248-NETWORK CONTRACT OFFICE 8 (36C248)",
+   "posted": "2026-12-21",
+   "due": "2026-12-29T13:00:00-05:00",
+   "snippet": "",
+   "desc": "",
+   "naics": [
+    "541690"
+   ],
+   "set_aside": "",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/f99c57cb4e714389ae11d5d4d85bded3/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Secondary NAICS 541690",
+    "Keywords: survey"
+   ],
+   "relevant": true,
+   "sol_type": "other"
+  },
+  {
+   "id": "SAM-f15de6ca02ea413a8c646c72c51cc1aa",
+   "src": "SAM",
+   "title": "Economic Model Validation Support Services.",
+   "sol": "86615527Q00007",
+   "type": "r",
+   "dept": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
+   "agency": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
+   "office": "CPO : GNMA SUPPORT DIVISION",
+   "posted": "2026-12-21",
+   "due": "2026-12-29T14:00:00-05:00",
+   "snippet": "",
+   "desc": "",
+   "naics": [
+    "541690"
+   ],
+   "set_aside": "",
+   "category": "",
+   "url": "https://sam.gov/workspace/contract/opp/f15de6ca02ea413a8c646c72c51cc1aa/view",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Secondary NAICS 541690"
+   ],
+   "relevant": true,
+   "sol_type": "other"
+  },
+  {
    "id": "SAM-edbe6ccf2ed64aa39d83a4f5b4995107",
    "src": "SAM",
    "title": "H365--Diagnostic Medical Physics Support and Services for the VA  Central California Health Care System",
@@ -11943,44 +10676,6 @@
    "sol_type": "other"
   },
   {
-   "id": "SAM-caeb780ff4374bea8d767995ef94bf84",
-   "src": "SAM",
-   "title": "Contractor Logistic Support for the Palletized High Energy Laser and the Army Multi-Purpose High Energy Laser Weapon Systems",
-   "sol": "W50RAJ-27-R-00X1",
-   "type": "r",
-   "dept": "DEPT OF DEFENSE",
-   "agency": "DEPT OF THE ARMY",
-   "office": "W6QK ACC-RSA",
-   "posted": "2026-12-07",
-   "due": "2026-12-22T16:00:00-06:00",
-   "snippet": "",
-   "desc": "",
-   "naics": [
-    "541690"
-   ],
-   "set_aside": "",
-   "category": "",
-   "url": "https://sam.gov/workspace/contract/opp/caeb780ff4374bea8d767995ef94bf84/view",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Secondary NAICS 541690"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
    "id": "SAM-0c01a4e00c58459f83cba91cbbaf0ede",
    "src": "SAM",
    "title": "R--Purdue Advanced Reactor Core Simulator Code",
@@ -12021,18 +10716,18 @@
    "sol_type": "rfp"
   },
   {
-   "id": "VA-IV132083",
+   "id": "VA-IV132149",
    "src": "VA",
-   "title": "IFB 26-00425, Facilities General Electrical Services",
-   "sol": "Invitation for Bids 132083",
+   "title": "IFB 27-096-4342 USP Oxygen Cylinder Rental, Delivery, and Exchange Services",
+   "sol": "Invitation for Bids 132149",
    "type": "",
    "dept": "Virginia",
-   "agency": "Hampton Roads Transit",
-   "office": "Hampton Roads, VA",
-   "posted": "2026-11-21T15:19:28.293Z",
-   "due": "2026-12-22T14:00:00Z",
-   "snippet": "To provide general electrical services at various Hampton Roads Transit facilities in Hampton Roads on a task order basis.",
-   "desc": "To provide general electrical services at various Hampton Roads Transit facilities in Hampton Roads on a task order basis.",
+   "agency": "City of Chesapeake",
+   "office": "City of Chesapeake Fire Department ",
+   "posted": "2026-11-24T07:55:34.627Z",
+   "due": "2026-12-29T14:00:00Z",
+   "snippet": "The City of Chesapeake is soliciting quotations from qualified vendors to provide the Chesapeake Fire Department (CFD) with United States Pharmacopeial (USP) Oxygen Cylinder Rental, Delivery and Exchange Services. Full Solicitation Can Be Viewed on OpenGov: ht",
+   "desc": "The City of Chesapeake is soliciting quotations from qualified vendors to provide the Chesapeake Fire Department (CFD) with United States Pharmacopeial (USP) Oxygen Cylinder Rental, Delivery and Exchange Services. Full Solicitation Can Be Viewed on OpenGov: https://procurement.opengov.com/portal/cityofchesapeakeva/projects/315231",
    "category": "Non-professional Services - Non-Technology",
    "va_small": "",
    "naics": [],
@@ -12083,6 +10778,80 @@
     "flags": [
      "Mentions in-person or on-site"
     ],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfq_quote"
+  },
+  {
+   "id": "VA-IV132957",
+   "src": "VA",
+   "title": "Hotel Lodging in Wytheville, VA for 20 people July 2027",
+   "sol": "Quick Quote 132957",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "office": "Wytheville, VA",
+   "posted": "2026-12-10T17:21:51.767Z",
+   "due": "2026-12-29T17:00:00Z",
+   "snippet": "Important: This is contingent on federal funding which will be confirmed on or before December 11, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Wytheville, VA for two (2) nights for approximately 20 people (estimated). Th",
+   "desc": "Important: This is contingent on federal funding which will be confirmed on or before December 11, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Wytheville, VA for two (2) nights for approximately 20 people (estimated). The final attendee count will be confirmed prior to the event. Hotel in Wytheville, VA should be less than one (1) mile from Wytheville Community College - 1000 East Main Street, Wytheville, VA 24382. Read the Scope of Services and the Terms & Conditions documents carefully for details.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfq_quote"
+  },
+  {
+   "id": "VA-IV133092",
+   "src": "VA",
+   "title": "Hotel Lodging in Lynchburg, VA for 15 people June 2027",
+   "sol": "Quick Quote 133092",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "office": "Lynchburg, VA",
+   "posted": "2026-12-14T18:40:25.033Z",
+   "due": "2026-12-29T17:00:00Z",
+   "snippet": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Lynchburg, VA for two (2) nights (6/6/2027 & 6/7/2027) for approximately 15 people (est",
+   "desc": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC seeks bids from hotels ONLY (no third-party companies or event planners) Lynchburg, VA for two (2) nights (6/6/2027 & 6/7/2027) for approximately 15 people (estimated). The final attendee count will be confirmed prior to the event. Hotel in Lynchburg, VA should be within walking distance (2 - 3 blocks) of Church St. and Commerce Street. Read the Scope of Services and the Terms & Conditions documents carefully for details.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
     "orals": "unconfirmed",
     "remote": false,
     "unconfirmed": [],
@@ -12209,18 +10978,18 @@
    "sol_type": "rfq_quote"
   },
   {
-   "id": "VA-IV132681",
+   "id": "VA-IV133218",
    "src": "VA",
-   "title": "IFB 161360 Equipment with operator - Bridge",
-   "sol": "Invitation for Bids 132681",
+   "title": "Lynchburg, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in June 2027",
+   "sol": "Quick Quote 133218",
    "type": "",
    "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties.",
-   "posted": "2026-12-16T10:24:50.877Z",
-   "due": "2026-12-28T10:00:00Z",
-   "snippet": "Equipment with operator for the Bridge Division of the Bristol District (Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties).",
-   "desc": "Equipment with operator for the Bridge Division of the Bristol District (Bland, Buchanan, Dickenson, Lee, Russell, Scott, Smyth Tazewell, Washington, and Wise counties).",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "office": "Lynchburg, VA",
+   "posted": "2026-12-16T14:42:31.933Z",
+   "due": "2026-12-29T17:00:00Z",
+   "snippet": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Lynchburg, ",
+   "desc": "Important: This is contingent on federal funding which will be confirmed by December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Lynchburg, VA for approximately 20 people (estimated) for two days in June 2027. The final attendee count will be confirmed 3 days prior to the event. Meals, beverages, etc. will need to be delivered to 3405 Old Fellows Rd, Lynchburg, VA 24501. Read the Scope of Services and Terms & Conditions documents carefully for details.",
    "category": "Non-professional Services - Non-Technology",
    "va_small": "",
    "naics": [],
@@ -12243,95 +11012,21 @@
     "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
-   "sol_type": "other"
+   "sol_type": "rfq_quote"
   },
   {
-   "id": "VA-IV132852",
+   "id": "VA-IV133194",
    "src": "VA",
-   "title": "RFP 218672706 Secondary Market Athletic Ticket Sales and Distribution Services",
-   "sol": "Request for Proposals 132852",
+   "title": "408347 - Laboratory Analysis Services",
+   "sol": "Invitation for Bids 133194",
    "type": "",
    "dept": "Virginia",
-   "agency": "Virginia Polytechnic Institute and State University",
-   "office": "Blacksburg, VA",
-   "posted": "2026-12-16T11:15:17.653Z",
-   "due": "2026-12-22T15:00:00Z",
-   "snippet": "Virginia Tech Athletics seeks a qualified partner to provide supplemental ticket distribution services for designated athletics events, including distribution through approved secondary market channels.",
-   "desc": "Virginia Tech Athletics seeks a qualified partner to provide supplemental ticket distribution services for designated athletics events, including distribution through approved secondary market channels.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV133009",
-   "src": "VA",
-   "title": "IFB 2027-033 Gas Cylinders for Welding Instruction",
-   "sol": "Invitation for Bids 133009",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "County of Roanoke",
-   "office": "Roanoke County, VA",
-   "posted": "2026-12-16T08:20:24.193Z",
-   "due": "2026-12-22T14:00:00Z",
-   "snippet": "The County of Roanoke, on behalf of Roanoke County Public Schools, is seeking a contract for the lease and service of various gas cylinders to be used in welding instruction.",
-   "desc": "The County of Roanoke, on behalf of Roanoke County Public Schools, is seeking a contract for the lease and service of various gas cylinders to be used in welding instruction.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "VA-IV127342",
-   "src": "VA",
-   "title": "RFP 160519 Economic Market Analysis",
-   "sol": "Request for Proposals 127342",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Statewide",
-   "posted": "2026-12-17T10:14:49.913Z",
-   "due": "2026-12-22T16:00:00Z",
-   "snippet": "The purpose of this Request for Proposal (RFP) is to solicit sealed proposals to establish a contract through competitive negotiation for the purchase of Economic Market Analysis for Cost Estimating and provide VDOT with an understanding of the scope and magni",
-   "desc": "The purpose of this Request for Proposal (RFP) is to solicit sealed proposals to establish a contract through competitive negotiation for the purchase of Economic Market Analysis for Cost Estimating and provide VDOT with an understanding of the scope and magnitude of critical resource shortages and market cost trends. This market analysis is critical to assist VDOT with estimating, budgeting, forecasting, and planning upcoming projects.",
+   "agency": "Hampton Roads Sanitation District",
+   "office": "HRSD",
+   "posted": "2026-12-16T09:41:46.657Z",
+   "due": "2026-12-29T14:30:00Z",
+   "snippet": "This Solicitation is for advertisement purposes ONLY \u00e2\u0080\u0093 Do Not Respond in eVA. TO SUBMIT A BID, you must be a Registered Supplier with HRSD. Suppliers must be fully registered in our ERP system prior to submitting a response. Please allow sufficient time for ",
+   "desc": "This Solicitation is for advertisement purposes ONLY \u00e2\u0080\u0093 Do Not Respond in eVA. TO SUBMIT A BID, you must be a Registered Supplier with HRSD. Suppliers must be fully registered in our ERP system prior to submitting a response. Please allow sufficient time for registration and approval, as incomplete or late registrations may prevent participation. To register (new), see attached: How to Register with HRSD. To log in (existing) OR for Technical Assistance, contact the HRSD Help Desk at erphelp@hrsd.com. Please DO NOT contact the Buyer listed for additional Solicitation documents. You will be redirected to the HRSD Help Desk.",
    "category": "Non-professional Services - Non-Technology",
    "va_small": "",
    "naics": [],
@@ -12355,74 +11050,36 @@
     "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
-   "sol_type": "rfp"
+   "sol_type": "other"
   },
   {
-   "id": "VA-IV133264",
+   "id": "VA-IV131942",
    "src": "VA",
-   "title": "704-23172R- Mission in Motion Printing Fabrication and Installation",
-   "sol": "Request for Proposals 133264",
+   "title": "RFQ 717035: Carpet Cleaning, Hard Floor Maintenance, and Restoration Cleaning Services",
+   "sol": "Invitation for Bids 131942",
    "type": "",
    "dept": "Virginia",
-   "agency": "Eastern State Hospital",
-   "office": "4601 IRONBOUND ROAD, WILLIAMSBURG, VIRGINIA 23188-2652",
-   "posted": "2026-12-17T13:38:13.760Z",
-   "due": "2027-01-19T15:00:00Z",
-   "snippet": "The purpose of this Request for Proposals (RFP) is to solicit offers for printing, fabrication, materials, and installation services of the items listed at Eastern State Hospital (ESH) with a responsive and responsible bidder. Eastern State Hospital in William",
-   "desc": "The purpose of this Request for Proposals (RFP) is to solicit offers for printing, fabrication, materials, and installation services of the items listed at Eastern State Hospital (ESH) with a responsive and responsible bidder. Eastern State Hospital in Williamsburg, Virginia is an agency of the Commonwealth of Virginia.",
+   "agency": "County of Loudoun",
+   "office": "Loudoun County",
+   "posted": "2026-12-18T10:26:11.083Z",
+   "due": "2026-12-29T16:00:00Z",
+   "snippet": "ATTENTION: Visit www.loudoun.gov/bids to download the solicitation for full details on the submission process. Online responses in EVA will not be accepted or considered. The intent of this Invitation for Bid (IFB) is for the County of Loudoun, Virginia (Count",
+   "desc": "ATTENTION: Visit www.loudoun.gov/bids to download the solicitation for full details on the submission process. Online responses in EVA will not be accepted or considered. The intent of this Invitation for Bid (IFB) is for the County of Loudoun, Virginia (County) to obtain firm fixed pricing from qualified and experienced firms to provide comprehensive carpet cleaning, hard\u00e2\u0080\u0091floor maintenance, and small\u00e2\u0080\u0091scale, non\u00e2\u0080\u0091hazardous restoration cleaning services at County\u00e2\u0080\u0091owned and leased facilities listed on Exhibit A of this IFB and may include additional County sites as requested.The County intends to award one (1) contract as a result of this IFB.",
    "category": "Non-professional Services - Non-Technology",
-   "va_small": "Small Priority",
+   "va_small": "",
    "naics": [],
    "set_aside": "",
    "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": false,
    "view": {
     "fails": [
-     "Virginia Small Priority needs SWaM certification"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "failed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV132856",
-   "src": "VA",
-   "title": "Native Tree Planting & Annual (2YR) Competition Control - Cave Hill NAP",
-   "sol": "Quick Quote 132856",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Department of Conservation and Recreation",
-   "office": "Cave Hill Natural Area PreserveAugusta County, Virginia",
-   "posted": "2026-12-17T15:26:05Z",
-   "due": "2026-12-22T17:00:00Z",
-   "snippet": "The Department of Conservation & Recreation (agency) seeks a qualified contractor to plant, and maintain for a period of two years, 2,500 tree seedlings on approximately 26 acres at Virginia\u00e2\u0080\u0099s Cave Hill Natural Area Preserve in Augusta County. An optional pr",
-   "desc": "The Department of Conservation & Recreation (agency) seeks a qualified contractor to plant, and maintain for a period of two years, 2,500 tree seedlings on approximately 26 acres at Virginia\u00e2\u0080\u0099s Cave Hill Natural Area Preserve in Augusta County. An optional pre-bid meeting will be hosted at Cave Hill Natural Area Preserve on Wednesday, December 16, 2026 at 2:00 PM. Please contact the project manager (info in posting attachment) to confirm your attendance.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "Small Priority",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Virginia Small Priority needs SWaM certification",
      "Deadline too tight"
     ],
     "flags": [],
     "orals": "unconfirmed",
     "remote": false,
     "unconfirmed": [],
-    "eligibility": "failed"
+    "eligibility": "unconfirmed"
    },
    "out": true,
    "score": 15,
@@ -12470,18 +11127,18 @@
    "sol_type": "rfq_quote"
   },
   {
-   "id": "VA-IV131628",
+   "id": "VA-IV133264",
    "src": "VA",
-   "title": "DVS West region Offices Security Improvements",
-   "sol": "Quick Quote 131628",
+   "title": "704-23172R- Mission in Motion Printing Fabrication and Installation",
+   "sol": "Request for Proposals 133264",
    "type": "",
    "dept": "Virginia",
-   "agency": "Virginia Department of Veterans Services",
-   "office": "\u00e2\u0080\u00a2 Big Stone Gap Benefit Office: 322 Cloverleaf Square, Suite E-1, Big Stone Gap, VA 24219\u00e2\u0080\u00a2 Danville Benefit Office: 441 Piney Forest Road, Suite B, Danville, VA 24540\u00e2\u0080\u00a2 Staunton Benefit Office: Greenbrier Office Complex, 1600 North Coalter Street, Building 1, Suite 17B, Staunton, VA 24401",
-   "posted": "2026-12-21T18:05:26.920Z",
-   "due": "2026-12-29T17:00:00Z",
-   "snippet": "The purpose of this Invitation for Bids (IFB) is to solicit sealed bids to establish a term contract for the purchase of efficient physical security environments that protect DVS employees. This includes implementing access control systems that enable staff to",
-   "desc": "The purpose of this Invitation for Bids (IFB) is to solicit sealed bids to establish a term contract for the purchase of efficient physical security environments that protect DVS employees. This includes implementing access control systems that enable staff to assess clients before granting them entry to the office suite. Where feasible and in compliance with infrastructure and building codes, DVS requests the following modifications to the DVS suite for additional layers of security.",
+   "agency": "Eastern State Hospital",
+   "office": "4601 IRONBOUND ROAD, WILLIAMSBURG, VIRGINIA 23188-2652",
+   "posted": "2026-12-22T10:51:35.197Z",
+   "due": "2027-01-19T15:00:00Z",
+   "snippet": "The purpose of this Request for Proposals (RFP) is to solicit offers for printing, fabrication, materials, and installation services of the items listed at Eastern State Hospital (ESH) with a responsive and responsible bidder. Eastern State Hospital in William",
+   "desc": "The purpose of this Request for Proposals (RFP) is to solicit offers for printing, fabrication, materials, and installation services of the items listed at Eastern State Hospital (ESH) with a responsive and responsible bidder. Eastern State Hospital in Williamsburg, Virginia is an agency of the Commonwealth of Virginia.",
    "category": "Non-professional Services - Non-Technology",
    "va_small": "Small Priority",
    "naics": [],
@@ -12504,22 +11161,22 @@
     "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
-   "sol_type": "rfq_quote"
+   "sol_type": "rfp"
   },
   {
-   "id": "VA-IV131788",
+   "id": "VA-IV132683",
    "src": "VA",
-   "title": "RFP 27034 - Stafford County Emergency Vet Services",
-   "sol": "Request for Proposals 131788",
+   "title": "IFB161389 Asphalt Patching Services Appomattox Res",
+   "sol": "Invitation for Bids 132683",
    "type": "",
    "dept": "Virginia",
-   "agency": "Stafford County",
-   "office": "Stafford County",
-   "posted": "2026-12-07T09:44:06.647Z",
-   "due": "2026-12-22T14:00:00Z",
-   "snippet": "Stafford County is seeking veterinarians to provide Emergency Veterinary Care Services for animals housed at the Stafford County Animal Shelter",
-   "desc": "Stafford County is seeking veterinarians to provide Emergency Veterinary Care Services for animals housed at the Stafford County Animal Shelter",
-   "category": "Professional Services",
+   "agency": "Virginia Department of Transportation",
+   "office": "Appomattox Residency",
+   "posted": "2026-12-22T08:18:49.833Z",
+   "due": "2026-12-29T14:00:00Z",
+   "snippet": "Asphalt Patching Services Appomattox Residency",
+   "desc": "Asphalt Patching Services Appomattox Residency",
+   "category": "Non-professional Services - Non-Technology",
    "va_small": "",
    "naics": [],
    "set_aside": "",
@@ -12538,10 +11195,85 @@
    "out": true,
    "score": 15,
    "why": [
-    "Category: Professional Services"
+    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
-   "sol_type": "rfp"
+   "sol_type": "other"
+  },
+  {
+   "id": "VA-IV131628",
+   "src": "VA",
+   "title": "DVS West region Offices Security Improvements",
+   "sol": "Quick Quote 131628",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Virginia Department of Veterans Services",
+   "office": "\u00e2\u0080\u00a2 Big Stone Gap Benefit Office: 322 Cloverleaf Square, Suite E-1, Big Stone Gap, VA 24219\u00e2\u0080\u00a2 Danville Benefit Office: 441 Piney Forest Road, Suite B, Danville, VA 24540\u00e2\u0080\u00a2 Staunton Benefit Office: Greenbrier Office Complex, 1600 North Coalter Street, Building 1, Suite 17B, Staunton, VA 24401",
+   "posted": "2026-12-21T18:05:26.920Z",
+   "due": "2026-12-29T17:00:00Z",
+   "snippet": "The purpose of this Invitation for Bids (IFB) is to solicit sealed bids to establish a term contract for the purchase of efficient physical security environments that protect DVS employees. This includes implementing access control systems that enable staff to",
+   "desc": "The purpose of this Invitation for Bids (IFB) is to solicit sealed bids to establish a term contract for the purchase of efficient physical security environments that protect DVS employees. This includes implementing access control systems that enable staff to assess clients before granting them entry to the office suite. Where feasible and in compliance with infrastructure and building codes, DVS requests the following modifications to the DVS suite for additional layers of security.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "Small Priority",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Virginia Small Priority needs SWaM certification",
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "failed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfq_quote"
+  },
+  {
+   "id": "VA-IV132478",
+   "src": "VA",
+   "title": "IFB 161354 Traffic Signal Maintenance",
+   "sol": "Invitation for Bids 132478",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Virginia Department of Transportation",
+   "office": "Staunton District",
+   "posted": "2026-12-08T15:04:53.200Z",
+   "due": "2026-12-29T14:00:00Z",
+   "snippet": "VDOT is soliciting sealed bids from qualified firms to provide traffic signal maintenance services, including furnishing and installing traffic signal components, to support the operation and maintenance of traffic signal systems within the eleven counties of ",
+   "desc": "VDOT is soliciting sealed bids from qualified firms to provide traffic signal maintenance services, including furnishing and installing traffic signal components, to support the operation and maintenance of traffic signal systems within the eleven counties of the Staunton District",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "other"
   },
   {
    "id": "VA-IV132691",
@@ -12652,44 +11384,6 @@
    "why": [
     "Category: Non-professional Services - Technology",
     "Summary mentions vehicle"
-   ],
-   "relevant": true,
-   "sol_type": "rfp"
-  },
-  {
-   "id": "VA-IV132135",
-   "src": "VA",
-   "title": "RFP 027-001 Safety and Security Consulting Services",
-   "sol": "Request for Proposals 132135",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Railway Express",
-   "office": "Alexandria ",
-   "posted": "2026-12-14T15:41:28.683Z",
-   "due": "2026-12-22T14:00:00Z",
-   "snippet": "The Virginia Railway Express (VRE) is soliciting Proposals to establish a Contract with one (1) qualified and experienced Consultant to provide safety and security consulting services, on an as-needed basis through Task Orders initiated by VRE. The Consultant ",
-   "desc": "The Virginia Railway Express (VRE) is soliciting Proposals to establish a Contract with one (1) qualified and experienced Consultant to provide safety and security consulting services, on an as-needed basis through Task Orders initiated by VRE. The Consultant shall furnish all labor, including all required services and supervision, materials, supplies, tools, transportation, and incidentals necessary to provide comprehensive risk mitigation services for VRE. These services include regulatory compliance management, safety and security analysis, program and policy development, program and project management, site and infrastructure design and management, and training development and administration.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Keywords: analysis, consulting",
-    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
    "sol_type": "rfp"
@@ -12807,6 +11501,43 @@
    "sol_type": "rfq_quote"
   },
   {
+   "id": "VA-IV132997",
+   "src": "VA",
+   "title": "Wytheville, VA - Delivered Catered Lunches, Beverages, and Refreshments - Two days in July 2027",
+   "sol": "Quick Quote 132997",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "Commonwealth's Attorneys' Services Council",
+   "office": "Wytheville, VA",
+   "posted": "2026-12-14T18:01:58.897Z",
+   "due": "2026-12-29T17:00:00Z",
+   "snippet": "Important: This is contingent on federal funding which will be confirmed on or before December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to W",
+   "desc": "Important: This is contingent on federal funding which will be confirmed on or before December 20, 2026. CASC is seeking bids from food vendors (no third-party companies or event planners) who can deliver lunches, breaktime beverages, and afternoon snacks to Wytheville, VA for approximately 20 people (estimated) for two days in July 2027. The final attendee count will be confirmed 3 days prior to the event. Meals, beverages, etc. will need to be delivered to Wytheville Community College - 1000 East Main Street, Wytheville, VA. Read the Scope of Services and Terms & Conditions documents carefully for details.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 15,
+   "why": [
+    "Category: Non-professional Services - Non-Technology"
+   ],
+   "relevant": true,
+   "sol_type": "rfq_quote"
+  },
+  {
    "id": "VA-IV132525",
    "src": "VA",
    "title": "IFB 161363 - Sunnybank Ferry Dry Dock ReBid",
@@ -12845,43 +11576,6 @@
    "sol_type": "other"
   },
   {
-   "id": "VA-IV133259",
-   "src": "VA",
-   "title": "Refuse Removal @ DOC Headquarters",
-   "sol": "Quick Quote 133259",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Department of Corrections",
-   "office": "Department of Corrections Headquarters6900 Atmore Drive, Richmond, VA 23225",
-   "posted": "2026-12-16T23:13:53.853Z",
-   "due": "2026-12-22T14:00:00Z",
-   "snippet": "The purpose of this Quick Quote (QQ) Solicitation is to establish a term contract with one qualified firm to provide refuse removal services (not hazardous or infectious) for the Department of Corrections (DOC) Headquarters.",
-   "desc": "The purpose of this Quick Quote (QQ) Solicitation is to establish a term contract with one qualified firm to provide refuse removal services (not hazardous or infectious) for the Department of Corrections (DOC) Headquarters.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
-  },
-  {
    "id": "VA-IV133246",
    "src": "VA",
    "title": "Conference and Event Planning Services",
@@ -12917,80 +11611,6 @@
    ],
    "relevant": true,
    "sol_type": "rfq_quote"
-  },
-  {
-   "id": "VA-IV133202",
-   "src": "VA",
-   "title": "161408 NOVA Scrap Metal Recycling Services",
-   "sol": "Quick Quote 133202",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "Arlington, Fairfax, Loudoun and Prince William Counties",
-   "posted": "2026-12-18T11:25:47.280Z",
-   "due": "2026-12-23T12:00:00Z",
-   "snippet": "VDOT is soliciting bids from qualified firms to establish a two year term contract for providing Scrap Metal Collection Dumpsters, Collection Services and Reimbursement Payments. The locations for Scrap Metal Dumpsters will be located within the Northern Virgi",
-   "desc": "VDOT is soliciting bids from qualified firms to establish a two year term contract for providing Scrap Metal Collection Dumpsters, Collection Services and Reimbursement Payments. The locations for Scrap Metal Dumpsters will be located within the Northern Virginia.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "rfq_quote"
-  },
-  {
-   "id": "VA-IV132285",
-   "src": "VA",
-   "title": "IFB 161356 - I95 Emerg Towing Svcs; Fxbrg District",
-   "sol": "Invitation for Bids 132285",
-   "type": "",
-   "dept": "Virginia",
-   "agency": "Virginia Department of Transportation",
-   "office": "I95 Fredericksburg District",
-   "posted": "2026-12-18T12:48:05.113Z",
-   "due": "2026-12-23T10:00:00Z",
-   "snippet": "VDOT is soliciting bids from qualified firms to provide towing equipment with experienced drivers/operators to perform roadway clearing operations on an as needed basis to assist during inclement weather and emergency events such as snow and ice, hurricanes, h",
-   "desc": "VDOT is soliciting bids from qualified firms to provide towing equipment with experienced drivers/operators to perform roadway clearing operations on an as needed basis to assist during inclement weather and emergency events such as snow and ice, hurricanes, heavily traveled holidays, etc. by removing inoperable vehicles that are impeding the flow of traffic and/or could interfere with safe and efficient operations, or the safety of the traveling public.",
-   "category": "Non-professional Services - Non-Technology",
-   "va_small": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Category: Non-professional Services - Non-Technology"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "VA-IV133321",
@@ -13067,22 +11687,23 @@
    "sol_type": "other"
   },
   {
-   "id": "NC-598-1",
-   "src": "NC",
-   "title": "Town of Long View PART-F Grant Project",
-   "sol": "598-1",
+   "id": "VA-IV132778",
+   "src": "VA",
+   "title": "IFB#161323 Enhanced Operations - Snow Removal",
+   "sol": "Invitation for Bids 132778",
    "type": "",
-   "dept": "North Carolina",
-   "agency": "TOWN OF LONG VIEW",
-   "office": "",
-   "posted": "2026-12-17T00:00:00-05:00",
-   "due": "2026-12-22T08:00:00-05:00",
-   "snippet": "The Town of Long View has identified the Long View Recreation Center as a priority for recreational \ninvestment and community development. The proposed improvements are intended to expand \nrecreational opportunities, enhance existing facilities, improve access",
-   "desc": "The Town of Long View has identified the Long View Recreation Center as a priority for recreational \ninvestment and community development. The proposed improvements are intended to expand \nrecreational opportunities, enhance existing facilities, improve accessibility, and provide a safe, \nattractive, and functional recreational destination for residents and visitors. \nThe Town has developed a Recreation Center Site Master Plan identifying proposed improvements \nthroughout the property. The existing master plan will serve as the foundation for project development; \nhowever, modifications may be necessary based on engineering assessments, site conditions, \ncommunity needs, regulatory requirements, construction costs, and available funding. \nThe Town intends to pursue the comprehensive implementation of the master plan through one or \nmore phases.",
-   "category": "",
+   "dept": "Virginia",
+   "agency": "Virginia Department of Transportation",
+   "office": "Roanoke and Botetourt Counties in VDOTs Salem District",
+   "posted": "2026-12-22T10:10:56.463Z",
+   "due": "2026-12-29T13:00:00Z",
+   "snippet": "The Virginia Department of Transportation (herein referred to as VDOT) is soliciting bids from qualified firms to provide various types of equipment with experienced and drivers/operators to perform Snow and Ice Removal operations on an as needed basis on VDOT",
+   "desc": "The Virginia Department of Transportation (herein referred to as VDOT) is soliciting bids from qualified firms to provide various types of equipment with experienced and drivers/operators to perform Snow and Ice Removal operations on an as needed basis on VDOT maintained portions of limited access primaries and interstates throughout Roanoke and Botetourt Counties in VDOTs Salem District.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
    "naics": [],
    "set_aside": "",
-   "url": "https://evp.nc.gov/solicitations/details/?id=00608fb1-5ffa-f111-a2d0-001dd80db495",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": false,
    "view": {
     "fails": [
@@ -13097,82 +11718,47 @@
    "out": true,
    "score": 15,
    "why": [
-    "Keywords: assessment"
+    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
    "sol_type": "other"
   },
   {
-   "id": "NC-Doc2502471147",
-   "src": "NC",
-   "title": "52-RFP-2502471144-PJW - DAC Correction Officer Recruitment Advertising",
-   "sol": "Doc2502471147",
+   "id": "VA-IV133589",
+   "src": "VA",
+   "title": "R101281 Athletic Signage Installation",
+   "sol": "Request for Proposals 133589",
    "type": "",
-   "dept": "North Carolina",
-   "agency": "DEPARTMENT OF ADULT CORRECTION",
-   "office": "",
-   "posted": "2026-12-04T00:00:00-05:00",
-   "due": "2026-12-22T14:00:00-05:00",
-   "snippet": "The purpose of this RFP is to solicit proposals from qualified marketing agencies to develop and execute a comprehensive advertising and outreach strategy for correctional officer recruitment statewide via our Indeed interface. The selected vendor will be resp",
-   "desc": "The purpose of this RFP is to solicit proposals from qualified marketing agencies to develop and execute a comprehensive advertising and outreach strategy for correctional officer recruitment statewide via our Indeed interface. The selected vendor will be responsible for:\u2022 Providing a cohesive, data driven campaign that leverages appropriate media channels.\u2022 Maximizes reach among target demographics, demonstrating an understanding of NCDAC\u2019s recruitment challenges.\u2022 Integration of multiple media platforms (e.g., radio, digital, streaming, outdoor, social, community outreach).\u2022 Using data driven methodology for targeting, message placement, and reach optimization. NCDAC seeks to find an agency partner with relevant experience executing large scale marketing campaigns for public sector awareness who can demonstrate success at reaching diverse and hard to recruit populations. North Carolina\u2019s low unemployment rate (~3.5%) requires us to pursue passive jobseekers, who make up 70-73% of the workforce. Our ideal partner would have experience delivering strong reach across the entire state, including deep penetration into rural counties and underserved labor markets.",
-   "category": "",
+   "dept": "Virginia",
+   "agency": "Norfolk State University",
+   "office": "Norfolk State University 700 Park Ave Norfolk VA 23504",
+   "posted": "2026-12-22T11:12:34.743Z",
+   "due": "2027-01-28T14:00:00Z",
+   "snippet": "Provide signage and graphic services for NSU Athletics facilities and other University departments as needed.",
+   "desc": "Provide signage and graphic services for NSU Athletics facilities and other University departments as needed.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "Small Priority",
    "naics": [],
    "set_aside": "",
-   "url": "https://evp.nc.gov/solicitations/details/?id=6b8cc53f-17f0-f111-84e7-001dd80072e8",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
    "unconfirmed": false,
    "view": {
     "fails": [
-     "Deadline too tight"
+     "Virginia Small Priority needs SWaM certification"
     ],
     "flags": [],
     "orals": "unconfirmed",
     "remote": false,
     "unconfirmed": [],
-    "eligibility": "unconfirmed"
+    "eligibility": "failed"
    },
    "out": true,
    "score": 15,
    "why": [
-    "Keywords: strategy"
+    "Category: Non-professional Services - Non-Technology"
    ],
    "relevant": true,
    "sol_type": "rfp"
-  },
-  {
-   "id": "NC-57-IFB 57-630",
-   "src": "NC",
-   "title": "Interior Fiber-Optic Network Refresh",
-   "sol": "57-IFB 57-630",
-   "type": "",
-   "dept": "North Carolina",
-   "agency": "ELIZABETH CITY STATE UNIVERSITY",
-   "office": "",
-   "posted": "2026-12-03T00:00:00-05:00",
-   "due": "2026-12-22T14:00:00-05:00",
-   "snippet": "The University seeks a qualified vendor to provide goods and services for an interior fiber-optic network refresh. This initiative will upgrade interior fiber connections between Main Distribution Frames (MDFs) and Intermediate Distribution Frames (IDFs) to im",
-   "desc": "The University seeks a qualified vendor to provide goods and services for an interior fiber-optic network refresh. This initiative will upgrade interior fiber connections between Main Distribution Frames (MDFs) and Intermediate Distribution Frames (IDFs) to improve network capacity, reliability, and support for instructional, administrative, research, and campus technology services.",
-   "category": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://evp.nc.gov/solicitations/details/?id=88d97e50-49ef-f111-84e9-001dd80bcb64",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 15,
-   "why": [
-    "Keywords: research"
-   ],
-   "relevant": true,
-   "sol_type": "other"
   },
   {
    "id": "NC-72-BPBW27032",
@@ -13247,81 +11833,6 @@
    "sol_type": "rfp"
   },
   {
-   "id": "NC-269-2027-063",
-   "src": "NC",
-   "title": "Digital Engagement and Communications Platform",
-   "sol": "269-2027-063",
-   "type": "",
-   "dept": "North Carolina",
-   "agency": "CITY OF CHARLOTTE",
-   "office": "",
-   "posted": "2026-11-20T00:00:00-05:00",
-   "due": "2026-12-22T17:00:00-05:00",
-   "snippet": "The City of Charlotte is seeking a qualified vendor to provide an Digital Engagement and Communication Platform. The selected vendor will provide a complete digital engagement and communications solution, including applicable software licensing, configuration,",
-   "desc": "The City of Charlotte is seeking a qualified vendor to provide an Digital Engagement and Communication Platform. The selected vendor will provide a complete digital engagement and communications solution, including applicable software licensing, configuration, implementation, integration, data migration, testing, training, onboarding, support, maintenance and upgrades.\n\nThe platform will support community, customer, employee and organizational initiatives. Representative uses include recurring newsletters and multi-channel communications; public information campaigns; project webpages and digital engagement spaces; surveys and feedback; meetings and events; stakeholder and audience management; and multi-phase initiatives involving online and in-person participation.",
-   "category": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://evp.nc.gov/solicitations/details/?id=3cf1ed27-28e5-f111-84e8-001dd80fedb8",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [
-     "Mentions in-person or on-site"
-    ],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 12,
-   "why": [
-    "Keywords: organizational, survey"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
-   "id": "NC-54-12252956-CM",
-   "src": "NC",
-   "title": "Qlik Software and Software Support",
-   "sol": "54-12252956-CM",
-   "type": "",
-   "dept": "North Carolina",
-   "agency": "DEPARTMENT OF TRANSPORTATION",
-   "office": "",
-   "posted": "2026-12-09T00:00:00-05:00",
-   "due": "2026-12-22T10:00:00-05:00",
-   "snippet": "The purpose of this Solicitation is to obtain pricing for and procure Qlik Software and Software Support for the Division of Motor Vehicles of the NC Department of Transportation. This software is used for business intelligence (BI), data integration, and data",
-   "desc": "The purpose of this Solicitation is to obtain pricing for and procure Qlik Software and Software Support for the Division of Motor Vehicles of the NC Department of Transportation. This software is used for business intelligence (BI), data integration, and data analytics solutions.",
-   "category": "",
-   "naics": [],
-   "set_aside": "",
-   "url": "https://evp.nc.gov/solicitations/details/?id=bf52afac-17f4-f111-84e9-001dd80072e8",
-   "unconfirmed": false,
-   "view": {
-    "fails": [
-     "Deadline too tight"
-    ],
-    "flags": [],
-    "orals": "unconfirmed",
-    "remote": false,
-    "unconfirmed": [],
-    "eligibility": "unconfirmed"
-   },
-   "out": true,
-   "score": 8,
-   "why": [
-    "Keywords: analytics",
-    "Summary mentions vehicle"
-   ],
-   "relevant": true,
-   "sol_type": "other"
-  },
-  {
    "id": "VA-IV132619",
    "src": "VA",
    "title": "N1512 - HACH INSTRUMENT LABORATORY EQUIPMENT, SUPPLIES, AND PREVENTATIVE MAINTENANCE",
@@ -13368,7 +11879,7 @@
    "dept": "Virginia",
    "agency": "Virginia Department of Wildlife Resources",
    "office": "Contractor's garage; vehicle is located in Bassett, Virginia.",
-   "posted": "2026-12-11T09:51:17.477Z",
+   "posted": "2026-12-22T09:19:33.920Z",
    "due": "2027-01-04T15:00:00Z",
    "snippet": "Replace fuel system in 2015 Ford F350",
    "desc": "Replace fuel system in 2015 Ford F350",
@@ -13406,7 +11917,7 @@
    "dept": "Virginia",
    "agency": "Region Ten Community Service Board",
    "office": "Region Ten Community Services Board",
-   "posted": "2026-12-16T14:52:36.860Z",
+   "posted": "2026-12-22T15:19:23.487Z",
    "due": "2026-12-23T15:00:00Z",
    "snippet": "Region Ten Community Services Board is seeking a contractor to provide safety and supervision services at the CITAC facility. The contractor will receive individuals from law enforcement, monitor and supervise individuals in crisis, help maintain a safe enviro",
    "desc": "Region Ten Community Services Board is seeking a contractor to provide safety and supervision services at the CITAC facility. The contractor will receive individuals from law enforcement, monitor and supervise individuals in crisis, help maintain a safe environment, respond to incidents, and provide trained staff to support daily operations. The contract will be awarded based on experience, staffing approach, qualifications, and cost.",
@@ -13434,6 +11945,44 @@
    ],
    "relevant": true,
    "sol_type": "rfp"
+  },
+  {
+   "id": "VA-IV132170",
+   "src": "VA",
+   "title": "ITB COVB-27-101735 Repair and Maintenance Services (Group Homes and ICFs)",
+   "sol": "Invitation for Bids 132170",
+   "type": "",
+   "dept": "Virginia",
+   "agency": "City of Virginia Beach",
+   "office": "COVB",
+   "posted": "2026-11-24T12:42:57.837Z",
+   "due": "2026-12-29T15:00:00Z",
+   "snippet": "To view solicitation information, please visit the City of Virginia Beach's Supplier Portal: https://finance.virginiabeach.gov/purchasing/supplier-services For assistance with the supplier registration process, or to find and download solicitation documents, p",
+   "desc": "To view solicitation information, please visit the City of Virginia Beach's Supplier Portal: https://finance.virginiabeach.gov/purchasing/supplier-services For assistance with the supplier registration process, or to find and download solicitation documents, please reach out to Supplier Services at supplierportal@vbgov.com.The City of Virginia Beach Department of Human Services is soliciting bids from qualified contractors to provide maintenance and repair services for its Group Homes and Intermediate Care Facilities (ICFs) on an as-needed basis. The goal of this Invitation to Bid (ITB) is to establish a contract with the lowest responsive and responsible bidder to ensure timely and effective facility upkeep.",
+   "category": "Non-professional Services - Non-Technology",
+   "va_small": "",
+   "naics": [],
+   "set_aside": "",
+   "url": "https://mvendor.cgieva.com/Vendor/public/AllOpportunities.jsp",
+   "unconfirmed": false,
+   "view": {
+    "fails": [
+     "Deadline too tight"
+    ],
+    "flags": [],
+    "orals": "unconfirmed",
+    "remote": false,
+    "unconfirmed": [],
+    "eligibility": "unconfirmed"
+   },
+   "out": true,
+   "score": 7,
+   "why": [
+    "Category: Non-professional Services - Non-Technology",
+    "Outside your services: repair"
+   ],
+   "relevant": true,
+   "sol_type": "other"
   },
   {
    "id": "VA-IV132465",
